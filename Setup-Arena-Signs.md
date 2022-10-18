@@ -25,7 +25,7 @@ Where `kit_id` is kit unique identifier.
 3. position
 4. (Optional) arena_id
 Where:
-* `STAT_TYPE` is a [Stat Type](http://77.222.60.131:8080/plugin/ama/tutorial/stats/statTypes).
+* `STAT_TYPE` is a [Stat Type](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Statistic-Types).
 * `position` is a number for the position in top.
 * `arena_id` is arena identifier (to display stats for certain arena only).
 
