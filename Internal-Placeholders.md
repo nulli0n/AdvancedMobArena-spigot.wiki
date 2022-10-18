@@ -1,0 +1,79 @@
+There is a bunch of placeholders related to certain plugin objects, which you can use in configs and messages.
+
+This is **NOT** for PlaceholderAPI!
+
+**Arena Placeholders:**
+* `%arena_id%` - Arena unique identifier (file name).
+* `%arena_name%` - Arena display name.
+* `%arena_players%` - Amount of total players on the arena.
+* `%arena_players_max%` - Amount of maximum allowed players on the arena.
+* `%arena_mobs%` - Amount of alive mobs on the arena.
+* `%arena_mobs_total%` - Total amount of mobs for the current arena wave.
+* `%arena_wave_number%` - Number of the current arena wave.
+* `%arena_wave_next_in%` - Amount of seconds before the next wave starts.
+* `%arena_timeleft%` - Time until the game autimatically ends.
+* `%arena_score%` - Total game score (score of all players).
+* `%arena_permission%` - Arena permission node.
+* `%arena_requirement_permission%` - Displays if arena requires permission to join.
+* `%arena_requirement_money%` - Displays amount of money required to join the arena.
+
+**Arena Player Placeholders:**
+* `%player_name%` - Player name.
+* `%player_lives%` - Amount of player lives.
+* `%player_streak%` - Current player kill streak.
+* `%player_streak_decay%` - Seconds until kill streak resets.
+* `%player_kills%` - Amount of mobs killed.
+* `%player_score%` - Player score.
+* `%player_balance%` - Amount of player balance depends on arena currency.
+
+**Arena Region Placeholders:**
+* `%region_id%` - Region unique identifier (file name).
+* `%region_name%` - Region display name.
+* `%region_active%` - Displays if region is enabled in the config.
+* `%region_default%` - Displays if region is default region.
+* `%region_state%` - Displays current region state.
+* `%region_triggers_locked%` - Displays conditions for region to be locked.
+* `%region_triggers_unlocked%` - Displays conditions for region to be unlocked.
+
+**Arena Reward Placeholders:**
+* `%reward_name%` - Reward display name.
+* `%reward_is_late%` - Displays if reward is given after the game.
+* `%reward_chance%` - Displays reward obtain chance.
+* `%reward_commands%` - Displays commands that reward executes.
+* `%reward_target_type%` - Displays reward target type.
+
+**Arena Shop Product Placeholders:**
+* `%shop_product_id%` - Product unique identifier.
+* `%shop_product_name%` - Product display name.
+* `%shop_product_commands%` - Commands that product executes.
+* `%shop_product_applicable_kits%` - List of kits allowed to purchase this product.
+* `%shop_product_price%` - Product price.
+* `%shop_product_item_lore%` - Displays lore of the product preview item.
+* `%shop_product_triggers_locked%` - Displays conditions for product to be locked.
+* `%shop_product_triggers_unlocked%` - Displays conditions for product to be unlocked.
+
+**Arena Spot Placeholders:**
+* `%spot_id%` - Spot unqiue identifier (file name).
+* `%spot_name%` - Spot display name.
+* `%spot_active%` - Displays if spot is enabled in the config.
+
+**Arena Wave Placeholders:**
+* `%arena_wave_id%` - Wave unique identifier.
+* `%arena_wave_mobs%` - List of mob ids included in this wave.
+
+**Arena Wave Amplificator Placeholders:**
+* `%wave_amplificator_id%` - Amplificator unique identifier.
+* `%wave_amplificator_value_amount%` - Amplificator value for mobs amount.
+* `%wave_amplificator_value_level%` - Amplificator value for mobs level.
+
+**Arena Kit Placeholders:**
+* `%kid_id%` - Kit unique identifier (file name).
+* `%kit_name%` - Kit display name.
+* `%kit_permission%` - Kit permission node.
+* `%kit_is_default%` - Displays if kit is default kit.
+* `%kit_is_permission%` - Displays if kit requires a permission.
+* `%kit_commands%` - Displays commands that kit executes on select.
+* `%kit_potion_effects%` - Displays potion effects that kit gives to a player.
+* `%kit_cost%` - Displays kit cost.
+* `%kit_is_available%` - Displays if kit is available for use on the arena.
+* `%kit_icon_lore%` - Displays lore of the kit icon.
