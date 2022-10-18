@@ -90,12 +90,12 @@ Here we should provide which arena waves we would like to spawn in this region. 
 In chat, you will see a list of all available arena waves. Click on wave we just created, zombies:
 ![](https://iili.io/tTrmKP.jpg)
 
-Also, starting from version 7.5.6 you can provide multiple arena wave ids for the region wave. In game it will randomly select and spawn only one of them, bringing more dynamics to your arena.
+Also, starting from version 7.5.6 you can provide multiple arena wave ids for the region wave. In game it will randomly select and spawn only one of them, bringing more dynamics to your arena.  
 We added arena wave to our region, now we have to specify at which region spawners it will spawn mobs and at which conditions. Click on region wave in GUI:
 ![](https://iili.io/tTrpl1.jpg)
 
-You can see Game Triggers button, which is used to define spawn conditions. You can make it to spawn at specified rounds. As it's the only wave in arena, we will make it to spawn each round.
-Click on Game Triggers. In chat, you will see a list of all available events/triggers. For now only WAVE_START trigger is supported. See [Arena Game Triggers](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Game-Event-Triggers) for more details about trigger values.
+You can see Game Triggers button, which is used to define spawn conditions. You can make it to spawn at specified rounds. As it's the only wave in arena, we will make it to spawn each round.  
+Click on Game Triggers. In chat, you will see a list of all available events/triggers. For now only WAVE_START trigger is supported. See [Arena Game Triggers](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Game-Event-Triggers) for more details about trigger values.  
 We will type WAVE_START %1, which means each one (regarding to arena round number) round; %2 means each two, etc:
 ![](https://iili.io/tTryUF.jpg)
 
