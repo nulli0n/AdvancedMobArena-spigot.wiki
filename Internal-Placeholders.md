@@ -77,3 +77,9 @@ This is **NOT** for PlaceholderAPI!
 * `%kit_cost%` - Displays kit cost.
 * `%kit_is_available%` - Displays if kit is available for use on the arena.
 * `%kit_icon_lore%` - Displays lore of the kit icon.
+
+**Stats Score Placeholders:**
+* `%score_position%` - Score position in a top list.
+* `%score_name%` - Score player name.
+* `%score_amount%` - Score amount.
+* `%score_stat_type%` - Score Stat Type.
