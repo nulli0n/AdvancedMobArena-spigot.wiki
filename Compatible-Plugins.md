@@ -1,0 +1,11 @@
+A list of all compatible plugins and available features by using them:
+* `HolographicDisplays`, `DecentHolograms`: Create dynamic holograms for Arenas, Kits, Regions and Stats, using the **/ama hologram* command.
+* `Citizens`: Add [Traits](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Citizens-Traits) to your NPCs. Place NPC above the [Stats Sign](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Signs#stats-sign-tips) to display leader name and skin.
+* `Essentials`: Auto-disable GodMode when join arenas.
+* `SunLight`: Auto-disable GodMode and Scoreboard when join arenas.
+* `mcMMO`: Disable skills and experience on arenas.
+* `ProtocolLib`: Allows to create and use Arena Scoreboards.
+* `PlaceholderAPI`: Adds placeholder for your server.
+
+# Known Issues
+* You can't click holograms when using `DecentHolograms`. But you can with `HolographicDisplays`.
