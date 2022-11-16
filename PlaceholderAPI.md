@@ -1,5 +1,5 @@
 * `%ama_coins%`
-* `%ama_stat_<Stat_Name>%`
+* `%ama_stats_<StatType>%`
 * `%ama_arena_arena%`
 * `%ama_arena_mobs%`
 * `%ama_arena_kills%`
