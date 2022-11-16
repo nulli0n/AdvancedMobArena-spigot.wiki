@@ -1,33 +1,21 @@
-# Arena
-You can create interactable signs to join and leave arenas.
-
-**Join Signs:**
+# Sign Format
+The first two lines must be always as following:
 1. AMA
-2. Join
-3. arena_id
+2. Sign_Type
 
-Where `arena_id` is your arena unique identifier.
+For next lines and sign types, please see below.
 
-# Kits
+# Sign Types
+* `ARENA_JOIN`: Joins the specified arena. Type **arena identifier** on the 3rd line.
+* `ARENA_LEAVE`: Leave the arena.
+* `ARENA_SHOP`: Open the arena shop.
+* `ARENA_READY`: Toggle your ready state.
+* `KIT`: Selects the specified kit. Type **kit identifier** on the 3rd line.
+* `KIT_SELECTOR`: Opens Kit Selector GUI.
+* `KIT_SHOP`: Opens Kit Shop GUI.
+* `STATS`: Displays the highest score for specified stat. Type [Stat Type](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Statistic-Types) on the 3rd line. Type **score position** on the 4th line with arena identifier: `1:my_arena`.
+* `STATS_OPEN`: Opens your Stats GUI.
 
-**Kit Select:**
-1. AMA
-2. Kit
-3. kit_id
-
-Where `kit_id` is kit unique identifier.
-
-# Stats
-
-**Top Stats Sign:**
-1. AMA
-2. STAT_TYPE
-3. position
-4. (Optional) arena_id
-Where:
-* `STAT_TYPE` is a [Stat Type](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Statistic-Types).
-* `position` is a number for the position in top.
-* `arena_id` is arena identifier (to display stats for certain arena only).
-
-Place a **Player Head** above the sign, or on a sign block to make it use the skin of the stats player of a sign.
-Create an NPC _(You need **Citizens** plugin)_ on a sign block to make it use the skin of the stats player of a sign.
+# Stats Sign Tips
+* Place a **Player Head** above the sign, or on a sign block to make it use the skin of the stats player from a sign.  
+* Create an NPC _(You need **Citizens** plugin)_ on a sign block to make it use the skin of the stats player from a sign.
