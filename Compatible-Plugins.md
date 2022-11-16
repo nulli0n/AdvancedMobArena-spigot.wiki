@@ -6,6 +6,9 @@ A list of all compatible plugins and available features by using them:
 * `mcMMO`: Disable skills and experience on arenas.
 * `ProtocolLib`: Allows to create and use Arena Scoreboards.
 * `PlaceholderAPI`: Adds placeholder for your server.
+* `GamePoints`: As a currency plugin.
+* `PlayerPoints`: As a currency plugin.
+* `Vault`: With Economy provider - as a currency plugin.
 
 # Known Issues
 * You can't click holograms when using `DecentHolograms`. But you can with `HolographicDisplays`.
