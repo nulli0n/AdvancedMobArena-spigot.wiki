@@ -1,7 +1,7 @@
 Command | Aliases | Description | Player only | Permission(s)
 -- | -- | -- | -- | --
 /ama balance | - | Show coins balance. | Yes | advancedmobarena.command.balance
-/ama coins | - | Coins management. | No | advancedmobarena.command.coins
+/ama currency | - | Currency management. | No | advancedmobarena.command.currency
 /ama editor | - | Open GUI editor. | Yes | advancedmobarena.admin
 /ama forceend [arena] (reason) | - | Force stop specified arena with specified reason. | No | advancedmobarena.command.forceend
 /ama forcestart [arena] | - | Force starts specified arena. | No | advancedmobarena.command.forcestart
