@@ -1,0 +1,14 @@
+* `%ama_coins%`
+* `%ama_stat_<Stat_Name>%`
+* `%ama_arena_arena%`
+* `%ama_arena_mobs%`
+* `%ama_arena_kills%`
+* `%ama_arena_streak%`
+* `%ama_arena_score%`
+* `%ama_arena_streak-decay%`
+* `%ama_arena_wave%`
+* `%ama_arena_players%`
+* `%ama_arena_time%`
+* `%ama_arena_money%`
+* `%ama_arena_next-wave%`
+* `%ama_arena_balance%`
