@@ -5,6 +5,7 @@ A list of all compatible plugins and available features by using them:
 * `Essentials`: Auto-disable GodMode when join arenas.
 * `SunLight`: Auto-disable GodMode and Scoreboard when join arenas.
 * `mcMMO`: Disable skills and experience on arenas.
+* `MMOCore`: For an Arena Join Level requirements.
 * `ProtocolLib`: Allows to create and use Arena Scoreboards.
 * `PlaceholderAPI`: Adds placeholder for your server.
 * `GamePoints`: As a currency plugin.
