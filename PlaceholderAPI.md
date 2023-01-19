@@ -11,4 +11,3 @@
 * `%ama_arena_timeleft%`
 * `%ama_arena_money%`
 * `%ama_arena_next_wave%`
-* `%ama_arena_balance%`
