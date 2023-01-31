@@ -1,3 +1,5 @@
+**THIS LIST IS A BIT OUTDATED, BUT STILL RELEVANT ENOUGH**
+
 Command | Aliases | Description | Player only | Permission(s)
 -- | -- | -- | -- | --
 /ama balance | - | Show coins balance. | Yes | advancedmobarena.command.balance
