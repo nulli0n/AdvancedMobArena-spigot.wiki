@@ -6,7 +6,7 @@
 Don't be scared by 'script' word here! In AMA, it's very simple to undertstand and use!
 
 Scripts are used to define the arena behavior: spawn mobs (waves), giving rewards, execute commands, etc.  
-All scripts are located in `/scirpts/` sub-folder of the arena folder. There you can create multiple YAML config files for your scripts.
+All scripts are located in `/scripts/` sub-folder of the arena folder. There you can create multiple YAML config files for your scripts.
 
 You can create and edit your scripts using the in-game editor.
 
