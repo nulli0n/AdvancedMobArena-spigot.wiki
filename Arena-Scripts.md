@@ -70,3 +70,25 @@ Here is a list of all arena events you can use in your scripts:
   * `REGION_LOCKED` - Called when some region locked.
   * `REGION_UNLOCKED` - Called when some region unlocked.
   * `SPOT_CHANGED` - Called when some spot changes its state.
+
+# ↔ Script Conditions
+Conditions in scripts are **optional**, but **highly** recommended to have! Without them, your arena mechanics will be too boring.
+
+Your scripts can have as many conditions as you want. Also, each script can have **multiple** condition sections. Script will be executed when **all conditions** from, at least, **one of the sections** are met. This means you can create simple 'if-else' statements in your scripts!
+
+Syntax for all conditions is as follows:
+```yaml
+[condition] [operator] [value]
+```
+
+<blockquote>
+⚠ <b>Note:</b> Comparing order in condition is always as in its syntax! So <b>[conditon]</b> object is compared by <b>[operator]</b> with your <b>[value]</b>. Example: <b>[wave_number] > 5</b> will return 'true' if arena wave is above 5.
+</blockquote>
+
+**Operators:**
+  * `= (EQUAL)` - Checks if both objects are equal. Applicable to all objects.
+  * `!= (NOT_EQUAL)` - Checks if both objects are not equal. Applicable to all objects.
+  * `> (GREATER)` - Checks if condition object is greater than provided value. Applicable to numbers only.
+  * `< (SMALLER)` - Checks if condition object is smaller than provided value. Applicable to numbers only.
+  * `% (EACH)` - Checks if condition object can be divided by provided value without remainder. Applicable to numbers only.
+  * `!% (EACH NOT)` - Checks if condition object divided by provided value will have remainder. Applicable to numbers only.
