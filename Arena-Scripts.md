@@ -92,3 +92,27 @@ Syntax for all conditions is as follows:
   * `< (SMALLER)` - Checks if condition object is smaller than provided value. Applicable to numbers only.
   * `% (EACH)` - Checks if condition object can be divided by provided value without remainder. Applicable to numbers only.
   * `!% (EACH NOT)` - Checks if condition object divided by provided value will have remainder. Applicable to numbers only.
+
+
+**List of conditions:**
+Condition | Returns | Comment | Example
+-- | -- | -- | --
+chance | Number in a range of 0.0 to 100.0 | For a classic chance check, use the **SMALLER** operator to your value. | [chance] < 10.0
+wave_number | Current arena wave | | [wave_number] > 10
+players_amount | Amount of players in arena | | [players_amount] = 1
+enemy_mobs_amount | Amount of alive enemy mobs | | [enemy_mobs_amount] = 0
+ally_mobs_amount | Amount of alive allied mobs | | [ally_mobs_amount] > 0
+game_score | Total arena score | Arena score computed by sum up score of each player | [game_score] > 500
+region_locked | - | Checks if region from specified value is locked | [region_locked] = main
+region_unlocked | - | Checks if region from specified value is unlocked | [region_unlocked] = main
+shop_locked | - | Checks if arena shop is locked | [shop_locked] = true
+shop_unlocked | - | Checks if arena shop is unlocked | [shop_unlocked] = true
+shop_category_locked | - | Checks if arena shop category is locked | [shop_category_locked] = potions
+shop_category_unlocked | - | Checks if arena shop category is unlocked | [shop_category_unlocked] = potions
+shop_product_locked | - | Checks if arena shop product is locked. Syntax is: `category:product` | [shop_product_locked] = potions:heal_potion
+shop_product_unlocked | - | Checks if arena shop product is unlocked. Syntax is: `category:product` | [shop_product_unlocked] = potions:heal_potion
+region_id | Region internal name | Use it only for `REGION_LOCK`, `REGION_UNLOCK` events! | [region_id] = main
+shop_category_id | Shop category internal name | Use it only for `SHOP_CATEGORY_LOCK`, `SHOP_CATEGORY_UNLOCK`, `SHOP_PRODUCT_LOCK`, `SHOP_PRODUCT_UNLOCK` events! | [shop_category_id] = potions
+shop_product_id | Shop product internal name | Use it only for `SHOP_PRODUCT_LOCK`, `SHOP_PRODUCT_UNLOCK` events! | [shop_product_id] = heal_potion
+spot_id | Spot internal name | Use it only for `SPOT_CHANGE` event! | [spot_id] = gate
+spot_id | Spot state internal name | Use it only for `SPOT_CHANGE` event! | [spot_state_id] = open
