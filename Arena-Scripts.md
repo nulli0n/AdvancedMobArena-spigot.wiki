@@ -27,7 +27,7 @@ spawn_zombies:
   Actions:
   - '[inject_wave] wave:"zombies" region:"main"'
 ```
-Here we used **mod** operator to check if current arena wave number can be divided by 1 with no remainder, so it will be true for each new round.
+Here we used **EACH** operator to check if current arena wave number can be divided by 1 with no remainder, so it will be true for any wave number.
 Also, we checked if the **main** arena region is unlocked, so mobs spawned there will be accessible for players.
 
 Then, we added an action to **inject** (spawn) wave to the arena with **wave** and **region** arguments. It's simple, isn't it?
@@ -83,6 +83,10 @@ Syntax for all conditions is as follows:
 
 <blockquote>
 ⚠ <b>Note:</b> Comparing order in condition is always as in its syntax! So <b>[conditon]</b> object is compared by <b>[operator]</b> with your <b>[value]</b>. Example: <b>[wave_number] > 5</b> will return 'true' if arena wave is above 5.
+</blockquote>
+
+<blockquote>
+⚠ <b>Note 2:</b> When having multiple condition sections, the check order of them is undefined. It may not evaluate the predicate on all sections if not necessary for determining the result.
 </blockquote>
 
 **Operators:**
