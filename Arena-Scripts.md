@@ -49,14 +49,24 @@ We have two condition sections here. The script will be executed when all condit
 
 This script will give reward named **heal_potion** to all players on the arena at the end of a round with 25% chance **or** every 3 rounds passed.
 
-# Arena Events
+# 📃 Arena Events
 Here is a list of all arena events you can use in your scripts:
-  * ** ** - Called when .
-  * ** ** - Called when .
-  * ** ** - Called when .
-  * ** ** - Called when .
-  * ** ** - Called when .
-  * ** ** - Called when .
-  * ** ** - Called when .
-  * ** ** - Called when .
-  * ** ** - Called when .
+  * `GAME_START` - Called when game started.
+  * `GAME_END_WIN` - Called when game ended by reaching the final wave.
+  * `GAME_END_LOSE` - Called when game ended by last player's death.
+  * `GAME_END_TIME` - Called when game ended due to timeout.
+  * `WAVE_START` - Called when a new round starts.
+  * `WAVE_END` - Called when all mobs of the current round are killed.
+  * `SHOP_LOCKED` - Called when arena shop locked.
+  * `SHOP_UNLOCKED` - Called when arena shop unlocked.
+  * `SHOP_CATEGORY_LOCKED` - Called when some shop category locked.
+  * `SHOP_CATEGORY_UNLOCKED` - Called when some shop category unlocked.
+  * `SHOP_ITEM_LOCKED` - Called when some shop product locked.
+  * `SHOP_ITEM_UNLOCKED` - Called when some shop product unlocked.
+  * `PLAYER_JOIN` - Called when a player joined the arena.
+  * `PLAYER_LEAVE` - Called when a player left the arena.
+  * `PLAYER_DEATH` - Called when a player died on arena.
+  * `MOB_KILLED` - Called when a mob is killed/died.
+  * `REGION_LOCKED` - Called when some region locked.
+  * `REGION_UNLOCKED` - Called when some region unlocked.
+  * `SPOT_CHANGED` - Called when some spot changes its state.
