@@ -102,16 +102,18 @@ Condition | Returns | Comment | Example
 -- | -- | -- | --
 chance | Number in a range of 0.0 to 100.0 | For a classic chance check, use the **SMALLER** operator to your value. | [chance] < 10.0
 wave_number | Current arena wave | | [wave_number] > 10
-players_amount | Amount of players in arena | | [players_amount] = 1
-enemy_mobs_amount | Amount of alive enemy mobs | | [enemy_mobs_amount] = 0
-ally_mobs_amount | Amount of alive allied mobs | | [ally_mobs_amount] > 0
-game_score | Total arena score | Arena score computed by sum up score of each player | [game_score] > 500
-region_locked | - | Checks if region from specified value is locked | [region_locked] = main
-region_unlocked | - | Checks if region from specified value is unlocked | [region_unlocked] = main
-shop_locked | - | Checks if arena shop is locked | [shop_locked] = true
-shop_unlocked | - | Checks if arena shop is unlocked | [shop_unlocked] = true
-shop_category_locked | - | Checks if arena shop category is locked | [shop_category_locked] = potions
-shop_category_unlocked | - | Checks if arena shop category is unlocked | [shop_category_unlocked] = potions
+players_amount | Amount of players in arena. | | [players_amount] = 1
+enemy_mobs_amount | Amount of alive enemy mobs. | | [enemy_mobs_amount] = 0
+ally_mobs_amount | Amount of alive allied mobs. | | [ally_mobs_amount] > 0
+game_score | Total arena score | Arena score computed by sum up score of each player. | [game_score] > 500
+region_is_empty | - | Checks if there are no players in specified region. | [region_is_empty] = main
+region_not_empty | - | Checks if there are any players in specified region. | [region_not_empty] = main
+region_locked | - | Checks if region from specified value is locked. | [region_locked] = main
+region_unlocked | - | Checks if region from specified value is unlocked. | [region_unlocked] = main
+shop_locked | - | Checks if arena shop is locked. | [shop_locked] = true
+shop_unlocked | - | Checks if arena shop is unlocked. | [shop_unlocked] = true
+shop_category_locked | - | Checks if arena shop category is locked. | [shop_category_locked] = potions
+shop_category_unlocked | - | Checks if arena shop category is unlocked. | [shop_category_unlocked] = potions
 shop_product_locked | - | Checks if arena shop product is locked. Syntax is: `category:product` | [shop_product_locked] = potions:heal_potion
 shop_product_unlocked | - | Checks if arena shop product is unlocked. Syntax is: `category:product` | [shop_product_unlocked] = potions:heal_potion
 region_id | Region internal name | Use it only for `REGION_LOCK`, `REGION_UNLOCK` events! | [region_id] = main
@@ -157,6 +159,7 @@ give_reward | `reward` `target` | Gives reward with specified id to specified ta
 run_command | `name` `target` | Executes specified command on specified target(s). | `[run_command] name:"say Hello!" target:"GLOBAL"`
 broadcast | `message` `target` | Sends specified message to specified target(s). | `[broadcast] message:"&eHello!" target:"PLAYER_ALL"`
 change_spot | `spot` `state` | Changes state of a spot with specified id to a specified state. | `[change_spot] spot:"gate" state:"open"`
+refill_supply_chest | `name` | Refills supply chest with specified id. | `[refill_supply_chest] name:"food"`
 adjust_mob_amount | `wave` `amount` | Increases/Decreases amount of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_amount] wave:"zombies" amount:"1"`
 adjust_mob_level | `wave` `amount` | Increases/Decreases levels of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_level] wave:"zombies" amount:"1"`
 inject_wave | `wave` `region` | Injects wave with specified id to be spawned in specified arena region. | `[inject_wave] wave:"zombies" region:"main"`
