@@ -1,3 +1,7 @@
+<blockquote>
+<b>⚠ Note:</b> Starting from v7.8.0, Game Triggers were replaced by Arena Scripts System.
+</blockquote>
+
 Arena Game Triggers allows you to customize arena behavior.
 
 **Value Syntax:**  
