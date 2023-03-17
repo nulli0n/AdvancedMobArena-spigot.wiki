@@ -1,7 +1,7 @@
 In this example we will create a new region for the arena we created in [Creation Tutorial](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Creation). This region will be locked until round #3 is completed. Also, we will spawn spiders in that room instead of zombies.
 
 <blockquote>
-<b>Note:</b> You can lock/unlock certain regions during the game. It can be useful to create map progression, where players should reach final location and fighting with different mobs on the way; creating special zones for boss rounds; and so on!
+<b>🔒 Lockable:</b> You can lock/unlock certain regions during the game. It can be useful to create map progression, where players should reach final location and fighting with different mobs on the way; creating special zones for boss rounds; and so on!
 </blockquote>
 
 Steps to create region are the same, here is an image of how it looks:
