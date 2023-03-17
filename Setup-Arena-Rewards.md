@@ -1,33 +1,36 @@
-For playing on arena, you can reward players by giving them custom items and executing commands. Rewards can be given to all players or to a random one. Every reward has a list of conditions when it will be given. Also, you can set if reward should be given in game instantly, or after the game, and set the reward chance.
+# 📕 Information
+Rewards are a good way to motivate players to move forward on the arena. 
 
-Let's create a simple reward that will give us an apple for each wave end.
+In this example, we will create simple **apple** reward that will be given with **20% chance** to random arena player when any mob is killed.
 
-Open /ama editor, click on Arena Manager, select an arena, and click on Reward Manager:
-![](https://iili.io/tTbqT7.jpg)
+# 🪜 Steps
+Creating rewards are simple:
+1. Go to `Arena Editor`.
+2. Click on `Arena Reward Manager`.
+3. Click on `Create Reward`.
+4. You will be prompted to enter reward identifier. Let's call it `apple`.
+5. Reward created. Open (click it).
 
-Click on New Reward:
-![](https://iili.io/tTbKpS.jpg)
+<div align="center">
+<img src="https://iili.io/HXDbLdX.png" alt="1.1" border="0">
+<img src="https://iili.io/HXDbP1I.png" alt="1.2" border="0">
+<img src="https://iili.io/HXDb6qN.png" alt="1.3" border="0">
+</div>
+<hr>
 
-Reward is created. Let's change it a bit. Click on reward in GUI:
-![](https://iili.io/tTbFv2.jpg)
+Now, disable `Late` reward option, so players will receive it right in the game, and click on `Items` to add actual reward items:
+<div align="center">
+<img src="https://iili.io/HXDbQ7n.png" alt="1.4" border="0">
+</div>
+<hr>
 
-Change reward name to Apple:
-![](https://iili.io/tTb3Yl.jpg)
+[Script](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) to make reward functional:
+<div align="center">
+<img src="https://iili.io/HXDbZes.png" alt="1.5" border="0">
+</div>
+<hr>
 
-Toggle reward 'late' state to give it right in game:
-![](https://iili.io/tTbBj9.jpg)
-
-Set reward chance to 100%:
-![](https://iili.io/tTboCu.jpg)
-
-Add an apple to reward items list:
-![](https://iili.io/tTbz4j.jpg)
-![](https://iili.io/tTbxEb.jpg)
-
-Now, set the [Game Events](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Game-Event-Triggers) when reward will be given. We will give it on each wave end, so WAVE_END %1:
-![](https://iili.io/tTbuYQ.jpg)
-
-Let's try it!  
-![](https://iili.io/tTbAvV.jpg)
-
-We got our apple!
+<div align="center">
+<h3>Result:</h3>
+<img src="https://iili.io/HXDbtmG.png" alt="1.6" border="0">
+</div>
