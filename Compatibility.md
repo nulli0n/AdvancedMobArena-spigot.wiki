@@ -14,7 +14,7 @@ To run **AdvancedMobArena**, you must have at least **Java 17** installed. For s
 
 Server Version | Compatibility | Info
 -- | -- | --
-1.19.4 | 🔴 Not yet | Soon....
+1.19.4 | 🟢 Best | Native. Will produce best results.
 1.19.3 | 🟢 Best | Native. Will produce best results.
 1.19.2 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
 1.18.2 | 🟢 Good | -
