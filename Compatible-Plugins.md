@@ -1,16 +1,63 @@
-A list of all compatible plugins and available features by using them:
-* `MythicMobs`: Spawn MythicMobs on arenas instead of regular arena mobs.
-* `HolographicDisplays`, `DecentHolograms`: Create dynamic holograms for Arenas, Kits, Regions and Stats, using the **/ama hologram** command.
-* `Citizens`: Add [Traits](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Citizens-Traits) to your NPCs. Place NPC above the [Stats Sign](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Signs#stats-sign-tips) to display leader name and skin.
-* `Essentials`: Auto-disable GodMode when join arenas.
-* `SunLight`: Auto-disable GodMode and Scoreboard when join arenas.
-* `mcMMO`: Disable skills and experience on arenas.
-* `MMOCore`: For an Arena Join Level requirements.
-* `ProtocolLib`: Allows to create and use Arena Scoreboards.
-* `PlaceholderAPI`: Adds placeholder for your server.
-* `GamePoints`: As a currency plugin.
-* `PlayerPoints`: As a currency plugin.
-* `Vault`: With Economy provider - as a currency plugin.
+# 🛠 Server Software
+**AdvancedMobArena** is compiled under **Spigot** and should work fine on all of it forks. There is a short list of them:
+* **Recommended:** Spigot, Paper
+* **Compatible:** Spigot, Paper, Purpur
 
-# Known Issues
-* You can't click holograms when using `DecentHolograms`. But you can with `HolographicDisplays`.
+All other softwares are untested and not guaranteed for the plugin work. Use it at your own risk. No support will be given.
+
+<blockquote>
+⚠ <b>Warning:</b> Do NOT use software, that allows you to combine plugins and mods! They are very unstable and more likely will cause only more issues.
+</blockquote>
+
+# ⚙ Server & Java Versions
+To run **AdvancedMobArena**, you must have at least **Java 17** installed. For supported server versions, please see the table below:
+
+Server Version | Compatibility | Info
+-- | -- | --
+1.19.4 | 🔴 Not yet | Soon....
+1.19.3 | 🟢 Best | Native. Will produce best results.
+1.19.2 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
+1.18.2 | 🟢 Good | -
+1.17.2 | 🟡 Decent | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
+
+<blockquote>
+⚠ <b>Disclaimer:</b> There are no guarantees for the plugin features to work for clients connected from lower versions using ViaBackwards/ViaRewind and similar plugins.
+</blockquote>
+
+<blockquote>
+📄 <b>Side Note:</b> Also, consider getting rid of plugins compiled under legacy (<1.13) API for better performance.
+</blockquote>
+
+# 🔗 Hard Dependencies
+You must install the [NexEngine](https://github.com/nulli0n/NexEngine-spigot/releases) plugin to run **AdvancedMobArena**. The plugin will not start without it.
+
+<blockquote>
+<b>Note:</b> Always install the <b>latest</b> release of engine plugin when it says in plugin updates, even if you already have it installed with the same version.
+</blockquote>
+
+# 🧩 Optional Plugins
+There are a few integrations with other plugins available to improve your experience with **AdvancedMobArena**. They all are completely optional!
+
+Plugin | Description
+-- | --
+[Vault](https://www.spigotmc.org/resources/34315/) | Allows you to use your economy plugin as a currency provider for AMA.
+[GamePoints](https://www.spigotmc.org/resources/84121/) | Allows you to use it as a currency provider for AMA.
+[PlayerPoints](https://www.spigotmc.org/resources/80745/) | Allows you to use it as a currency provider for AMA.
+[Citizens](https://www.spigotmc.org/resources/13811/) | Allows you to display player skins when placing NPCs above [Stats Signs](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Signs).
+[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | Allows you to create dynamic holograms for Arenas, Kits, Regions and Stats, using the **/ama hologram** command.
+[DecentHolograms](https://www.spigotmc.org/resources/96927/) | Allows you to create dynamic holograms for Arenas, Kits, Regions and Stats, using the **/ama hologram** command.
+[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) | Provides a few more [Placeholders](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/PlaceholderAPI) to use in other plugins. You don't need to install any expansions, it's already packed in the plugin.
+[ProtocolLib](https://www.spigotmc.org/resources/1997/) | Allows to create and use **Arena Scoreboards**.
+[MythicMobs](https://www.spigotmc.org/resources/5702/) | Allows you to use it as a **Mob Provider** to spawn custom mobs.
+[BossMania](https://www.spigotmc.org/resources/87464/) | Allows you to use it as a **Mob Provider** to spawn custom mobs.
+[EliteMobs](https://www.spigotmc.org/resources/40090/) | Allows you to use it as a **Mob Provider** to spawn custom mobs.
+[EssentialsX](https://www.spigotmc.org/resources/9089/) | Auto-disable **GodMode** when join arenas.
+[SunLight](https://www.spigotmc.org/resources/67733/) | Auto-disable **GodMode** and **Scoreboard** when join arenas.
+[mcMMO](https://www.spigotmc.org/resources/64348/) | Allows you to disable skills and experience on certain arenas.
+[MMOCore](https://www.spigotmc.org/resources/70575/) | Can be used as a **Level Provider** for arena Join Level Requirements.
+
+# ❌ Incompatible/Unsupported Plugins
+Plugin | State | Reason
+-- | -- | --
+CMI (Holograms) | 🔴 Won't support | Messy API
+DecentHolograms | 🟡 Minor | Arena holograms are not clickable. Use `HolographicDisplays` if you want them to be.
