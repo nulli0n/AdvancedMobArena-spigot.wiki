@@ -1,9 +1,9 @@
-# Information
+# 📕 Information
 In **AdvancedMobArena** you can dynamically change certain parts of the arena map during the game! This may be extremely useful to create (un)lockable doors, change landscape, etc.
 
 In addition to our second region created in [Regions Tutorial](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Regions), in this example we will crate a gate to that region. It will be closed when region is locked, and opened when region is unlocked.
 
-# Steps
+# 🪜 Steps
 First, we need to create our spot:
 1. Go to `Arena Editor`.
 2. Click on `Arena Spot Manager`.
@@ -26,6 +26,7 @@ Now, we need to define spot area, so it will know where and what blocks needs to
 
 <div align="center">
 <img src="https://iili.io/HXDG6pp.png" alt="1.4" border="0">
+<br>
 <img src="https://iili.io/HXDGtGn.png" alt="1.5" border="0">
 </div>
 <hr>
@@ -53,6 +54,15 @@ When all states are created, don't forget to enable the spot:
 <img src="https://iili.io/HXDGpaf.png" alt="2.1" border="0">
 </div>
 <hr>
+
+Also, we need two [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) to make our spot functional:
+<div align="center">
 <img src="https://iili.io/HXDGyv4.png" alt="2.2" border="0">
 <img src="https://iili.io/HXDMJu2.png" alt="2.3" border="0">
+</div>
+<hr>
+
+<div align="center">
+<h3>Result:</h3>
 <img src="https://iili.io/HXDMdjS.png" alt="2.4" border="0">
+</div>
