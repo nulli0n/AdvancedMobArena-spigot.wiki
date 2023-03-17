@@ -1,49 +1,58 @@
-In AdvancedMobArena, we can create spots, a special places, that can be changed during the game at certain conditions. Such feature allows you to dynamically change the arena environment, creating opening/closing doors and other cool things!
+# Information
+In **AdvancedMobArena** you can dynamically change certain parts of the arena map during the game! This may be extremely useful to create (un)lockable doors, change landscape, etc.
 
-Let's create a spot, that will open/close the gate to our second region we created in [Region Lock/Unlock State](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Region-States) guide.
-Open /ama editor, click on Arena Manager, select an arena, and click on Spot Manager:  
-![](https://iili.io/tuRPb2.jpg)
+In addition to our second region created in [Regions Tutorial](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Regions), in this example we will crate a gate to that region. It will be closed when region is locked, and opened when region is unlocked.
 
-Click on New Spot:
-![](https://iili.io/tuR4R4.jpg)
+# Steps
+First, we need to create our spot:
+1. Go to `Arena Editor`.
+2. Click on `Arena Spot Manager`.
+3. Click on `Create Spot`.
+4. You will be prompted to enter spot identifier. Let's call it `gate`.
+5. Spot created. It complains about some things. Let's fix them.
+6. Open (click) it.
 
-Enter unique spot name (do no use spaces and special characters), let's use gate:
-![](https://iili.io/tuR6Ol.jpg)
+<div align="center">
+<img src="https://iili.io/HXDGLQt.png" alt="1.1" border="0">
+<img src="https://iili.io/HXDGiTN.png" alt="1.2" border="0">
+<img src="https://iili.io/HXDGsjI.png" alt="1.3" border="0">
+</div>
+<hr>
 
-Spot is created. Now we have to define cuboid spot area, where we change our blocks. Click on spot in GUI:
-![](https://iili.io/tuRrJf.jpg)
+Now, we need to define spot area, so it will know where and what blocks needs to be changed:
+1. Click on `Spot Setup Kit`.
+2. You will get a set of tools. Read their usage descriptions and define the spot area.
+3. Use `Save Tool` when you're done.
 
-Click on Spot Cuboid Tool to get a cuboid selector:
-![](https://iili.io/tuRLW7.jpg)
+<div align="center">
+<img src="https://iili.io/HXDG6pp.png" alt="1.4" border="0">
+<img src="https://iili.io/HXDGtGn.png" alt="1.5" border="0">
+</div>
+<hr>
 
-Set two corners for spot area like we did it with regions in [Creating an Arena](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Creation) guide:
-![](https://iili.io/tuRQs9.jpg)
+Spot area defined. It's time to create different states for it. Since we need to close and open the gate, it will have two states: `opened` and `closed`:
+1. Click on `Spot States`.
+2. Click on `Create State`.
+3. You will be prompted for state identifier. Enter `closed`.
+4. Do the same for `opened` state.
+5. Once states are created, we have to (re)build them. Left click the `closed` state and build gate inside the defined spot area.
+6. Use `Save Tool` when you're done.
+7. Do the same for `opened` state.
 
-Cuboid is defined. Now we have an area, where we will build different spot stats. Click on Spot States:
-![](https://iili.io/tuRD0u.jpg)
+<div align="center">
+<img src="https://iili.io/HXDGZCX.png" alt="1.6" border="0">
+<img src="https://iili.io/HXDGD4s.png" alt="1.7" border="0">
+<img src="https://iili.io/HXDGm3G.png" alt="1.8" border="0">
+<br>
+<img src="https://iili.io/HXDM9yl.png" alt="1.9" border="0">
+</div>
+<hr>
 
-Click on New State:
-![](https://iili.io/tuRtfe.jpg)
-
-Enter unique state name (do not use spaces and special characters). First state will be opened:
-![](https://iili.io/tuRbUb.jpg)
-
-State created. Let's set the [Game Events](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Game-Event-Triggers) when this state will be used. Our region is unlocked at end of the 3rd wave, so we will use the same trigger:
-![](https://iili.io/tuRpJj.jpg)
-
-Now let's rebuild this gate to make it 'opened'. Click on a state with Shift+Left and start building:
-![](https://iili.io/tuRy5x.jpg)
-
-We removed a few iron bars and changed red block to green ones.  
-Now we create a closed state, doing the same steps. For triggers, we will use GAME_START true and WAVE_START 4 to close gate at game start and when the 4th is started, as our first region will be locked at that wave:
-![](https://iili.io/tu59OQ.jpg)
-![](https://iili.io/tu5HbV.jpg)
-
-Don't forget to enable our spot:
-![](https://iili.io/tu5dzB.jpg)
-
-Let's try it now!
-![](https://iili.io/tu52WP.jpg)
-![](https://iili.io/tu5KqF.jpg)
-
-Our gate is working!
+When all states are created, don't forget to enable the spot:
+<div align="center">
+<img src="https://iili.io/HXDGpaf.png" alt="2.1" border="0">
+</div>
+<hr>
+<img src="https://iili.io/HXDGyv4.png" alt="2.2" border="0">
+<img src="https://iili.io/HXDMJu2.png" alt="2.3" border="0">
+<img src="https://iili.io/HXDMdjS.png" alt="2.4" border="0">
