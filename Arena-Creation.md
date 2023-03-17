@@ -1,125 +1,156 @@
-Open the editor /ama editor and click on Arena Manager:
-![](https://iili.io/tTgUva.jpg)
+# Arena Structure
+Before we can start, let me explain a bit of arenas structure.
 
-Now click on New Arena:
-![](https://iili.io/tTg83F.jpg)
+All arenas consists of 'regions', aka playable zones. Each region has its own cuboid selection to determine its borders and create map protection. They can be used in many ways: creating boss rooms, different & dynamic mob spawnings, complete dungeon systems, etc. But if your arena has simple sqaure/ellipse shape with no extra rooms, a one single region will be enough for you.
 
-Enter unique arena identifier (do not use spaces and special characters), let's type tutorial:
-![](https://iili.io/tTggyJ.jpg)
+Arenas are driven by internal [Script System](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) (don't be scared, it's really simple!). Spawning mobs (waves), giving rewards, unlocking regions, etc. all are done with these scripts. This will give you a lot of possibilities and freedom in your creations. **Please, check it out before start!**
 
-We created basic config for our arena. Click on it in GUI:
-![](https://iili.io/tTgSYg.jpg)
+<blockquote>
+<b>⚠ Note:</b> Some buttons in the editor may change their positions/names with updates, but the creation process will stay the same.
+</blockquote>
 
-We need to create 'playable' zones for the arena, where mobs will be spawned, click on Region Manager:
-![](https://iili.io/tTg6jR.jpg)
+# Creating Arena
+When creating and managing your arenas, you will use in-game editor all the time. It's important to do things using the editor instead of plain config editing. To open editor type `/ama editor`.
 
-Click on New Region:
-![](https://iili.io/tTg4Tv.jpg)
+<blockquote>
+<b>Note:</b> In the most cases when creating things for arenas, you will be prompted to enter identifiers for them. You may find it annoying after some time, but it's very important to give you maximum control over your arena. These identifiers will be used when creating scripts for your arena, so choose them wisely.
+</blockquote>
 
-Enter unique region identifier (do not use spaces and special characters), let's type default:
-![](https://iili.io/tTgPQp.jpg)
+Okay, let's create out first arena! Open editor and follow the instructions:
+1. Click on `Arena Editor`.
+2. Click on `Create an Arena`.
+3. You will be prompted to enter arena identifier. Let's use `tutorial`.
+4. We created blank arena configuration. It complains about some things we need to setup in next steps.
+5. Click it.
 
-We created a config for our first arena region, now we need to setup it, click on region in GUI:
-![](https://iili.io/tTgsCN.jpg)
+![](https://iili.io/HXDFhOP.png)
+![](https://iili.io/HXDFX5B.png)
+![](https://iili.io/HXDFOWg.png)
 
-Click on Region Setup Kit:
-![](https://iili.io/tTgLGI.jpg)
+# Creating First Region
+We need to define an area for our arena where mobs and players will be spawned. In this example we have a very simple square arena. We will expand it in next tutorials. For now, follow the instructions:
+1. Click on `Region Manager`.
+2. Click on `Create Region`.
+3. You will be prompted to enter region identifier. Let's use `main`.
+4. Region created. It also complains about some things needs to be fixed.
+5. Click it.
 
-We got special items to define region locations, let's start with region cuboid selection using Region Cuboid Selector:
-![](https://iili.io/tTgQ4t.jpg)
+![](https://iili.io/HXDFvqJ.png)
+![](https://iili.io/HXDFesa.png)
+![](https://iili.io/HXDF80v.png)
 
-Select two corners for region cuboid by left and right click on blocks:
-![](https://iili.io/tTgt3X.jpg)
-![](https://iili.io/tTrhSn.jpg)
+<hr>
 
-Now, set player spawn location with Region Spawn Tool. Stay at a block, where you want set spawn, and use right-click with item in hand:
-![](https://iili.io/tTrWFt.jpg)
-![](https://iili.io/tTrXcX.jpg)
+Now, we need to define region area and create spawn points:
+1. Click on `Region Setup Kit`.
+2. You will get a set of tools. Read their descriptions to get a usage idea.
+3. Approx result you can see below.
+4. When you're done, use the `Save Tool` to return in Editor.
 
-Now, add mob spawn locations using Region Spawner Tool. Click on block(s), where you want mobs to spawn (use right click on the same block to remove mob spawner):
-![](https://iili.io/tTrMPI.jpg)
-![](https://iili.io/tTrNAG.jpg)
+![](https://iili.io/HXDFSgR.png)
 
-Almost done, we also have Region Hologram Tool and Region Container Tool. The first one is not needed right now, let's use the second one. Take Region Container Tool in a hand and place some chests somewhere inside the region:
-![](https://iili.io/tTrw9s.jpg)
+![](https://iili.io/HXDFr5N.png)
+![](https://iili.io/HXDFgJp.png)
+![](https://iili.io/HXDF6bt.png)
 
-Now right-click on them with the same tool in hand:
-![](https://iili.io/tTrONf.jpg)
+<hr>
 
-These chests can be used to generate some items inside them during the game on certain conditions.
-Now select Exit/Save Tool and use it with right-click.
-Region is almost done. Now click on Region Default to set region as default region:
-![](https://iili.io/tTret4.jpg)
+Now, set our region as default one and enable it (make sure it does not complain about any problems):
 
-Default region is a region, where players are spawned when the game starts, default region is always active for the first arena wave.
-Now, return to arena main editor menu and click on Wave Manager:
-![](https://iili.io/tTr8V2.jpg)
+![](https://iili.io/HXDF4eI.png)
+![](https://iili.io/HXDFizX.png)
 
-Then click on Waves:
-![](https://iili.io/tTrvol.jpg)
+<blockquote>
+<b>Note:</b> Default region is the first place, where players will spawn on game start. Make sure your region bounds are valid and covers all your arena/room including floor.
+</blockquote>
 
-We need to define waves with mobs for our arena to spawn them in regions. Click on New Wave:
-![](https://iili.io/tTrSPS.jpg)
+# Setup Arena Locations
+Also we need to define a few global locations for our arena:
+1. Return to `Arena Editor`.
+2. Click on `Arena Setup Kit`.
+3. You will get a set of tools. Like with **Region Setup Kit**, read their descriptions and use to set arena locations.
+4. Approx result you can see below.
 
-Enter unqiue wave identifier (do not use spaces and special characters). We will use this identifier when adding waves in our regions. Let's type zombies:
-![](https://iili.io/tTrgK7.jpg)
+![](https://iili.io/HXDFsXn.png)
 
-We created a wave, but it does not contains any mobs, let's add some. Click on wave in GUI:
-![](https://iili.io/tTrrl9.jpg)
+![](https://iili.io/HXDFt1f.png)
 
-Click on Wave Mobs:
-![](https://iili.io/tTrPHu.jpg)
+# Creating Waves
+Arena zone and locations are set. But no mobs will be spawned there. Let's fix that by creating a simple wave with zombies:
+1. Go to `Arena Editor`.
+2. Click on `Arena Wave Manager`.
+3. Click on `Create Wave`.
+4. You will be prompted to enter wave identifier. Let's call it `zombies`.
+5. Wave created. Now open (click) it.
 
-Click on New Mob:
-![](https://iili.io/tTr4Se.jpg)
+<div align="center">
+<img src="https://iili.io/HXDFZqG.png">
+<img src="https://iili.io/HXDFLss.png">
 
-In chat, you will see list of all available mobs (the ones from /mobs/ directory, and ones from MythicMobs if you have it installed). Let's select zombie and zombie_villager:
-![](https://iili.io/tTriAb.jpg)
+<img src="https://iili.io/HXDFDg4.png">
+<img src="https://iili.io/HXDFmdl.png">
+</div>
 
-Now, we have two mobs in our wave. Let's change amount for normal zombies to 4, and spawn chance for villager ones to 30:
-![](https://iili.io/tTrsNj.jpg)
-![](https://iili.io/tTrLDx.jpg)
-![](https://iili.io/tTrZoQ.jpg)
+<hr>
 
-Ok, we created our first wave. Now we need to add to our region. Return back to arena main menu and click on Region Manager. Click on created region (default in our case) and click on Region Wave Manager:
-![](https://iili.io/tTrtVV.jpg)
+Each wave is simply a set of mobs to be spawned together. Our wave don't have any yet, let's add a few ones:
+1. Click on `Add Mob`.
+2. A new entry will appear. We have to assign some mob with it since it's `null`.
+3. Left click it and select `zombie` from a list of suggested values.
+4. Create another mob for `zombie_baby`.
+5. Also, we set amount of `zombie` mob to `4`, amount of `zombie_baby` to `2` and a chance for `zombie_baby` of `25%`.
+6. Approx result you can see below.
 
-Here we should provide which arena waves we would like to spawn in this region. We have only one wave now, so we'll use it. Click on New Wave:
-![](https://iili.io/tTrDiB.jpg)
+<div align="center">
+<img src="https://iili.io/HXDFp72.png">
+</div>
+<br>
 
-In chat, you will see a list of all available arena waves. Click on wave we just created, zombies:
-![](https://iili.io/tTrmKP.jpg)
+You may notice the `Provider` field. If you have supported custom mob plugins installed, you will be able use them as providers to spawn custom mobs. By default internal `AMA` provider is used with mobs created in `/mobs/` sub-folder.
 
-Also, starting from version 7.5.6 you can provide multiple arena wave ids for the region wave. In game it will randomly select and spawn only one of them, bringing more dynamics to your arena.  
-We added arena wave to our region, now we have to specify at which region spawners it will spawn mobs and at which conditions. Click on region wave in GUI:
-![](https://iili.io/tTrpl1.jpg)
+# Creating Scripts
+Our first arena is almost done! The only thing left is to create a script to spawn our wave. If you still haven't checked out the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page, it's a good time to!
 
-You can see Game Triggers button, which is used to define spawn conditions. You can make it to spawn at specified rounds. As it's the only wave in arena, we will make it to spawn each round.  
-Click on Game Triggers. In chat, you will see a list of all available events/triggers. For now only WAVE_START trigger is supported. See [Arena Game Triggers](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Game-Event-Triggers) for more details about trigger values.  
-We will type WAVE_START %1, which means each one (regarding to arena round number) round; %2 means each two, etc:
-![](https://iili.io/tTryUF.jpg)
+We will spawn our `zombies` wave every time a new round starts. Let's start:
+1. Go to `Arena Editor`.
+2. Click on `Arena Script Manager`.
+3. Click on `Create Category`.
+4. You will be prompted to enter identifier. Let's call it `waves`, - where we make scripts for your waves.
+5. Category created. Open (click) it.
 
-Now click on Wave Spawners. In chat, you will see a list of all region spawners available. Names of spawners are generated depends on the block type and amount of spawners for that block.
-We have only two spawners in our region and will use both of them:
-![](https://iili.io/tT4HHg.jpg)
-![](https://iili.io/tT4JRa.jpg)
+<div align="center">
+<img src="https://iili.io/HXDK9m7.png" border="0">
+<img src="https://iili.io/HXDFyeS.png" border="0">
+<img src="https://iili.io/HXDKJI9.png" border="0">
+</div>
+<hr>
 
-Return to region editor menu and click on Inactive button to enable our region. It should became green meaning we setup it proreply:
-![](https://iili.io/tT4dOJ.jpg)
+Category names does not really matter. They exist to help you organize your scripts. Let's create a script for our wave:
+1. Click on `Create Script`.
+2. You will be prompted to enter identifier. Let's call it `spawn_zombies`.
+3. Script created. It has `WAVE_START` event by default. Exactly what we need in this case.
+4. Now, we need to add conditions and actions to it. Open (click) it.
 
-Our region is ready, but we also need to setup arena lobby and spectate locations. Return to arena editor and click on Arena Setup Kit:
-![](https://iili.io/tT42Dv.jpg)
+<div align="center">
+<img src="https://iili.io/HXDKdXe.png" border="0">
+<img src="https://iili.io/HXDK2Lu.png" border="0">
+</div>
+<hr>
 
-We got a few tools to setup global arena locations. Stay on a block, where you want to set certain location and use item with right-click:
-![](https://iili.io/tT4FxR.jpg)
-![](https://iili.io/tT4KVp.jpg)
 
-Leave location is not necessary to setup if you want players to return back to their previous location instead of a special one.
-Now use Exit Tool.
-Basically our arena is ready for the first tests, enable it in editor:
-![](https://iili.io/tT4fiN.jpg)
 
-Let's try it out! Type /ama join tutorial:
-![](https://iili.io/tT4BfI.jpg)
+<div align="center">
+<img src="https://iili.io/HXDKFqb.png" border="0">
+<img src="https://iili.io/HXDKK1j.png" border="0">
+<img src="https://iili.io/HXDKfrx.png" border="0">
+</div>
+<hr>
 
-It's working! Now you have knowledge about creating basic arena. See other guides for more advanced setup.
+<div align="center">
+<img src="https://iili.io/HXDKBdQ.png" border="0">
+<img src="https://iili.io/HXDKNv2.png" border="0">
+<img src="https://iili.io/HXDKj24.png" border="0">
+<img src="https://iili.io/HXDKX4f.png" border="0">
+<img src="https://iili.io/HXDKwYl.png" border="0">
+</div>
+
