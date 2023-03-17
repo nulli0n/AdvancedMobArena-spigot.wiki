@@ -18,6 +18,7 @@
 <li>📦 <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Supply-Chests">Creating Supply Chests</a></li>
 <li>🎁 <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Rewards">Creating Rewards</a></li>
 <li>🏬 <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Shop">Creating Shop</a></li>
+<li>🪧 <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Signs">Creating Signs</a></li>
 </ul>
 
 <h2>🧩 Integrations</h2>
