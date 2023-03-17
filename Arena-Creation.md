@@ -116,7 +116,7 @@ Each wave is simply a set of mobs to be spawned together. Our wave don't have an
 </div>
 <br>
 
-You may notice the `Provider` field. If you have [Compatible](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Compatible-Plugins) custom mob plugins installed, you will be able use them as providers to spawn custom mobs. By default internal `AMA` provider is used with mobs created in `/mobs/` sub-folder.
+You may notice the `Provider` field. If you have [Compatible](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Compatibility) custom mob plugins installed, you will be able use them as providers to spawn custom mobs. By default internal `AMA` provider is used with mobs created in `/mobs/` sub-folder.
 
 # ⚙ Creating Scripts
 Our first arena is almost done! The only thing left is to create a script to spawn our wave. If you still haven't checked out the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page, it's a good time to!
