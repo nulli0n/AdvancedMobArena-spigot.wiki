@@ -162,4 +162,5 @@ change_spot | `spot` `state` | Changes state of a spot with specified id to a sp
 refill_supply_chest | `name` | Refills supply chest with specified id. | `[refill_supply_chest] name:"food"`
 adjust_mob_amount | `wave` `amount` | Increases/Decreases amount of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_amount] wave:"zombies" amount:"1"`
 adjust_mob_level | `wave` `amount` | Increases/Decreases levels of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_level] wave:"zombies" amount:"1"`
-inject_wave | `wave` `region` `spawners` | Injects wave with specified id to be spawned in specified arena region at specified region spawners. | `[inject_wave] wave:"zombies" region:"main"`  `[inject_wave] wave:"zombies" region:"main" spawners:"s1,s2,s3"`
+inject_wave | `wave` `region` `spawners` | Injects wave with specified id to be spawned in specified arena region at specified region spawners. | `[inject_wave] wave:"zombies" region:"main"`  
+`[inject_wave] wave:"zombies" region:"main" spawners:"s1,s2,s3"`
