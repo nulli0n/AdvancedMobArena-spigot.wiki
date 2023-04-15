@@ -29,6 +29,8 @@
     * `advancedmobarena.bypass` - Bypass all the plugin restrictions.
         * `advancedmobarena.bypass.arena` - Bypass all arena restrictions.
             * `advancedmobarena.bypass.arena.join.ingame` - Allows to join the arena during the active game.
+            * `advancedmobarena.bypass.arena.join.payment` - Bypasses arena join payments.
+            * `advancedmobarena.bypass.arena.join.level` - Bypasses arena level requirements.
             * `advancedmobarena.bypass.arena.game.commands` - Allows to use any commands in arena.
         * `advancedmobarena.bypass.kit` - Bypass all kit restrictions.
             * `advancedmobarena.bypass.kit.cost` - Bypasses kit cost.
