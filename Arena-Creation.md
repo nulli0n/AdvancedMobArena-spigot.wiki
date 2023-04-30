@@ -150,7 +150,7 @@ Category names does not really matter. They exist to help you organize your scri
 Since we want to spawn our zombies **every** new round, we need a condition to check the current round number. In this case we will do it using the `% (EACH)` operator comparing to `1`:
 1. Right click our script for conditions editor.
 2. Click on `Create Conditions Section`. Learn about sections on the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page.
-3. You will be prompted to enter identifier. It does not really matter, so just `default`.
+3. You will be prompted to enter identifier. It does not really matter, so just type `default`.
 4. Section created. Left click it to add a new condition.
 5. You will be prompted to enter condition. Type `wave_number % 1`.
 6. Condition is added.
@@ -168,7 +168,7 @@ Now we need to add a script action that will spawn our wave:
 3. Click on `Create Action`.
 4. You will be prompted to enter action name. Select or type `inject_wave`.
 5. Action added. As you can see, it has two parameters: `wave` and `region`. Learn more about action parameters on the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page.
-6. Let's assign `wave` with our `zombies`, and `region` with our `main` region.
+6. Let's assign `wave` with our `zombies`, and `region` with our `main` region. Note: In this tutorial we created region named `main`, if you used other name, make sure to use replace it here.
 7. Approx script result you can see below.
 
 <div align="center">
