@@ -1,7 +1,3 @@
-<blockquote>
-<b>Note:</b> This is a feature of upcoming <b>v7.8.0</b> update.
-</blockquote>
-
 # 📚 Information
 Don't be scared by 'script' word here! In AMA, it's very simple to undertstand and use!
 
@@ -101,7 +97,8 @@ Syntax for all conditions is as follows:
 Condition | Returns | Comment | Example
 -- | -- | -- | --
 chance | Number in a range of 0.0 to 100.0 | For a classic chance check, use the **SMALLER** operator to your value. | [chance] < 10.0
-wave_number | Current arena wave | | [wave_number] > 10
+wave_number | Current arena wave (round). **Outdated!** Please, use **round_number** instead. | | [wave_number] > 10
+round_number | Current arena round. You can provide multiple values. | | [round_number] > 10 [round_number] = 1,5,7
 players_amount | Amount of players in arena. | | [players_amount] = 1
 enemy_mobs_amount | Amount of alive enemy mobs. | | [enemy_mobs_amount] = 0
 ally_mobs_amount | Amount of alive allied mobs. | | [ally_mobs_amount] > 0
