@@ -57,6 +57,10 @@ Plugin | Description
 [MMOCore](https://www.spigotmc.org/resources/70575/) | Can be used as a **Level Provider** for arena Join Level Requirements.
 
 # ❌ Incompatible/Unsupported Plugins
+
+**PLEASE NOTE**  
+Any plugins that spawns entities inside the arena region may cause arena progress to "stuck" until removed. For example, sit/chairs plugins spawns invisible armor stands, which will be detected by AMA as arena mobs. There is no real way to detect if spawned entities are not arena mobs because of many factors. For example, we **can** detect if **arena** is about to spawn mobs, but what if arena mobs are MythicMobs actually, which can summon other mobs at any time? In this case we have no way to detect this and those mobs will be ignored. So, for best results, create a special world for your arena(s), where all cosmetic/pet plugins will be disabled.
+
 Plugin | State | Reason
 -- | -- | --
 CMI (Holograms) | 🔴 Won't support | Messy API
