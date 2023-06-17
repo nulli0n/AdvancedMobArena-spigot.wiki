@@ -1,7 +1,8 @@
 # 🛠 Server Software
-**AdvancedMobArena** is compiled under **Spigot** and should work fine on all of it forks. There is a short list of them:
+**AdvancedMobArena** is compiled under **Spigot** and should work fine on all of it forks:
 * **Recommended:** Spigot, Paper
-* **Compatible:** Spigot, Paper, Purpur
+* **Compatible:** Spigot, Paper, Purpur, Pufferfish
+* **Not Supported:** MultiPaper, Folia
 
 All other softwares are untested and not guaranteed for the plugin work. Use it at your own risk. No support will be given.
 
@@ -14,7 +15,8 @@ To run **AdvancedMobArena**, you must have at least **Java 17** installed. For s
 
 Server Version | Compatibility | Info
 -- | -- | --
-1.19.4 | 🟢 Best | Native. Will produce best results.
+1.20.1 | 🟢 Best | Native. Will produce best results.
+1.19.4 | 🟢 Best | Will produce best results.
 1.19.3 | 🟢 Best | Native. Will produce best results.
 1.19.2 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
 1.18.2 | 🟢 Good | -
