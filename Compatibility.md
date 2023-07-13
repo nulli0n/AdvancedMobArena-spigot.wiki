@@ -17,8 +17,8 @@ Server Version | Compatibility | Info
 -- | -- | --
 1.20.1 | 🟢 Best | Native. Will produce best results.
 1.19.4 | 🟢 Best | Will produce best results.
-1.19.3 | 🟢 Best | Native. Will produce best results.
-1.19.2 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
+1.19.3 | 🔴 No | Use 1.19.4
+1.19.2 | 🔴 No | Use 1.19.4
 1.18.2 | 🟢 Good | -
 1.17.1 | 🟡 Decent | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
 
