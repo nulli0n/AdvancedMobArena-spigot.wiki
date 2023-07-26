@@ -1,21 +1,29 @@
-**THIS LIST IS A BIT OUTDATED, BUT STILL RELEVANT ENOUGH**
+The main plugin command name can be changed in the `config.yml`. By default it's `advancedmobarena` or `ama`.
 
-Command | Aliases | Description | Player only | Permission(s)
--- | -- | -- | -- | --
-/ama balance | - | Show coins balance. | Yes | advancedmobarena.command.balance
-/ama currency | - | Currency management. | No | advancedmobarena.command.currency
-/ama editor | - | Open GUI editor. | Yes | advancedmobarena.admin
-/ama forceend [arena] (reason) | - | Force stop specified arena with specified reason. | No | advancedmobarena.command.forceend
-/ama forcestart [arena] | - | Force starts specified arena. | No | advancedmobarena.command.forcestart
-/ama help | - | Show plugin commands. | No | advancedmobarena.user
-/ama hologram | - | Stats hologram management. | Yes | advancedmobarena.admin
-/ama join (arena) | - | Join to specified (or random) arena. | Yes | advancedmobarena.command.join
-/ama leave | - | Leave the arena. | Yes | advancedmobarena.command.leave
-/ama list | - | Open arenas GUI. | Yes | advancedmobarena.command.list
-/ama reload | - | Reload the plugin. | No | advancedmobarena.admin
-/ama score | - | Manage player's in-game score. | No | advancedmobarena.command.score
-/ama shop | - | Open arena shop. | Yes | advancedmobarena.command.shop
-/ama skipwave (amount) | - | Skip specified amount of waves. | Yes | advancedmobarena.command.skipwave
-/ama spectate [arena] | - | Join the specified arena as spectator. | Yes | advancedmobarena.command.spectate
-/ama spot | - | Manage arena spot's game settings. | Yes | advancedmobarena.command.spot
-/ama stats | - | Open stats GUI. | Yes | advancedmobarena.user
+**[]** - Optional, **<>** - Required
+
+<!--Flag **-s** will make silent command execution (target player won't be notified).-->
+
+* `/ama [help]` - List of all plugin commands.
+* `/ama reload` - Reload the plugin.
+* `/ama coins [help]` - List of all coins sub-commands.
+    * `/ama coins add <player> <amount>` - Add coins to a player.
+    * `/ama coins remove <player> <amount>` - Remove coins off a player.
+    * `/ama coins set <player> <amount>` - Set coins amount for a player.
+    * `/ama coins balance [player]` - View [player's] coins balance.
+* `/ama hologram [help` - List of all hologram sub-commands.
+    * `/ama hologram add` - Add hologram for certain arena stuff.
+    * `/ama hologram remove` - Remove arena stuff hologram.
+* `/ama editor` - Open AMA Editor.
+* `/ama forceend <arena>` - Force stop the arena.
+* `/ama forcestart <arena>` - Force start the arena.
+* `/ama join [arena]` - Join the arena.
+* `/ama leave` - Leave the arena.
+* `/ama list` - Open Arena list GUI.
+* `/ama region <lock/unlock> <region>` - Lock or unlock the arena region.
+* `/ama score <add/take/set> <player> <amount>` - Modify player's game score.
+* `/ama setactive <arena> <true/false>` - Enable/Disable the arena.
+* `/ama shop` - Open arena shop.
+* `/ama skipround [arena] [amount]` - Skip specified amount of rounds for arena.
+* `/ama spectate <arena>` - Spectate the arena.
+* `/ama spot state <spot> <state>` - Change arena's spot state.
