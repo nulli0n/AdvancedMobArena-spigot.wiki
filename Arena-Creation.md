@@ -152,7 +152,7 @@ Since we want to spawn our zombies **every** new round, we need a condition to c
 2. Click on `Create Conditions Section`. Learn about sections on the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page.
 3. You will be prompted to enter identifier. It does not really matter, so just type `default`.
 4. Section created. Left click it to add a new condition.
-5. You will be prompted to enter condition. Type `wave_number % 1`.
+5. You will be prompted to enter condition. Type `round_number % 1`.
 6. Condition is added.
 
 <div align="center">
