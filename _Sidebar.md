@@ -8,6 +8,7 @@
 <li>⛔ <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Permissions">Permissions</a></li>
 <li>📜 <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts">Scripts</a></li>
 <li>💲 <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Currency">Currencies</a></li>
+<li>🦈 <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Supported-Mobs">Supported Mobs</a></li>
 </ul>
 
 <h2>🗺 Tutorials</h2>
