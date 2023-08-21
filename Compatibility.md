@@ -57,6 +57,9 @@ Plugin | Description
 [SunLight](https://www.spigotmc.org/resources/67733/) | Auto-disable **GodMode** and **Scoreboard** when join arenas.
 [mcMMO](https://www.spigotmc.org/resources/64348/) | Allows you to disable skills and experience on certain arenas.
 [MMOCore](https://www.spigotmc.org/resources/70575/) | Can be used as a **Level Provider** for arena Join Level Requirements.
+[CombatPets](https://www.spigotmc.org/resources/100360/) | Bring pets on the arena (or prevent it).
+[MCPets](https://www.spigotmc.org/resources/97628/) | Bring pets on the arena (or prevent it).
+[AdvancedPets](https://www.spigotmc.org/resources/99971/) | Bring pets on the arena (or prevent it).
 
 # ❌ Incompatible/Unsupported Plugins
 
