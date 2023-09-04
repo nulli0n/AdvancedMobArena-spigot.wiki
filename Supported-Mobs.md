@@ -9,6 +9,7 @@ Yes, neutral and animal mobs have melee attacks.
 * **Piglin Brute** (1.20+)
 * **Hoglin** (1.20+)
 * **Zoglin** (1.20+)
+* **Warden** (1.20+)
 * **Bee**
 * **Blaze**
 * **Cat**
