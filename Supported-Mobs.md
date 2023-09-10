@@ -1,3 +1,7 @@
+# Pathfinding Issues
+While all mobs have permanent target to arena players & player's allies, some of them (such as Slimes) are unable to calculate path to the target's location (game limitations). This result for those mobs to stuck into walls and other objects that should be avoided when moving in target's direction.
+
+# Mob list
 Here is a list of all mobs that are supported in the **AdvancedMobArena** by default.  
 All of these mobs can be used to fight against players or arena mobs.  
 Yes, neutral and animal mobs have melee attacks.
