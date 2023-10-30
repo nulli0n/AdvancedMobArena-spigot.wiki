@@ -18,15 +18,20 @@ spawn_zombies:
   Event: WAVE_START
   Conditions:
     default:
-    - '[wave_number] % 1.0'
+    - '[round_number] % 1.0'
     - '[region_unlocked] = main'
   Actions:
   - '[inject_wave] wave:"zombies" region:"main"'
 ```
-Here we used **EACH** operator to check if current arena wave number can be divided by 1 with no remainder, so it will be true for any wave number.
-Also, we checked if the **main** arena region is unlocked, so mobs spawned there will be accessible for players.
+Basically, we can translate it as following:
+```
+When new round starts (Event: WAVE_START)
+  if current round number has no remained when divided by 1 ([round_number] % 1.0) 
+  and if arena region with ID main is unlocked ([region_unlocked] = main), 
+  spawn wave with ID "zombies" in region with ID "main" ([inject_wave] wave:"zombies" region:"main").
+```
 
-Then, we added an action to **inject** (spawn) wave to the arena with **wave** and **region** arguments. It's simple, isn't it?
+It may look difficult, but I promise you, once you created a few of your own scripts, you will get it very easy!
 
 More complex script example:
 ```yaml
