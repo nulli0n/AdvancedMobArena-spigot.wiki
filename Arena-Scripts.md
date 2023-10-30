@@ -26,7 +26,7 @@ spawn_zombies:
 Basically, we can translate it as following:
 ```
 When new round starts (Event: WAVE_START)
-  if current round number has no remained when divided by 1 ([round_number] % 1.0) 
+  if current round number has no remainder when divided by 1 ([round_number] % 1.0),
   and if arena region with ID main is unlocked ([region_unlocked] = main), 
   spawn wave with ID "zombies" in region with ID "main" ([inject_wave] wave:"zombies" region:"main").
 ```
