@@ -123,7 +123,7 @@ shop_category_id | Shop category internal name | Use it only for `SHOP_CATEGORY_
 shop_product_id | Shop product internal name | Use it only for `SHOP_PRODUCT_LOCK`, `SHOP_PRODUCT_UNLOCK` events! | [shop_product_id] = heal_potion
 spot_id | Spot internal name | Use it only for `SPOT_CHANGE` event! | [spot_id] = gate
 spot_id | Spot state internal name | Use it only for `SPOT_CHANGE` event! | [spot_state_id] = open
-spot_in_state | - | Checks if certain spot has a certain state. | [spot_in_state] = gate:open (gate = spot id, open = spot state id)
+spot_in_state | - | Checks if certain spot has a certain state. Syntax is: `spotId:stateId` | [spot_in_state] = gate:open
 
 # ▶ Script Actions
 Actions defines what your script will do on certain arena event and if all script conditions are met.
