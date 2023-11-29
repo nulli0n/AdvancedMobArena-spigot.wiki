@@ -103,11 +103,12 @@ Condition | Returns | Comment | Example
 -- | -- | -- | --
 chance | Number in a range of 0.0 to 100.0 | For a classic chance check, use the **SMALLER** operator to your value. | [chance] < 10.0
 wave_number | Current arena wave (round). **Outdated!** Please, use **round_number** instead. | | [wave_number] > 10
-round_number | Current arena round. You can provide multiple values. | | [round_number] > 10 [round_number] = 1,5,7
+round_number | Current arena round. You can provide multiple values. | | [round_number] > 10 <br> [round_number] = 1,5,7
 players_amount | Amount of players in arena. | | [players_amount] = 1
 enemy_mobs_amount | Amount of alive enemy mobs. | | [enemy_mobs_amount] = 0
 ally_mobs_amount | Amount of alive allied mobs. | | [ally_mobs_amount] > 0
 game_score | Total arena score | Arena score computed by sum up score of each player. | [game_score] > 500
+mob_id | Mob identifier. <br> Format is: `proider:mob_name` <br> Provider names you can see in AMA startup logs. | Use it only for `MOB_KILLED` event! | [mob_id] = ama:zombie <br> [mob_id] = mythicmobs:skeletonking
 region_is_empty | - | Checks if there are no players in specified region. | [region_is_empty] = main
 region_not_empty | - | Checks if there are any players in specified region. | [region_not_empty] = main
 region_locked | - | Checks if region from specified value is locked. | [region_locked] = main
@@ -122,8 +123,11 @@ region_id | Region internal name | Use it only for `REGION_LOCK`, `REGION_UNLOCK
 shop_category_id | Shop category internal name | Use it only for `SHOP_CATEGORY_LOCK`, `SHOP_CATEGORY_UNLOCK`, `SHOP_PRODUCT_LOCK`, `SHOP_PRODUCT_UNLOCK` events! | [shop_category_id] = potions
 shop_product_id | Shop product internal name | Use it only for `SHOP_PRODUCT_LOCK`, `SHOP_PRODUCT_UNLOCK` events! | [shop_product_id] = heal_potion
 spot_id | Spot internal name | Use it only for `SPOT_CHANGE` event! | [spot_id] = gate
-spot_id | Spot state internal name | Use it only for `SPOT_CHANGE` event! | [spot_state_id] = open
-spot_in_state | - | Checks if certain spot has a certain state. Syntax is: `spotId:stateId` | [spot_in_state] = gate:open
+spot_state_id | Spot state internal name | Use it only for `SPOT_CHANGE` event! | [spot_state_id] = open
+spot_in_state | - | Checks if certain spot has a certain state. <br> Syntax is: `spotId:stateId` | [spot_in_state] = gate:open
+variable_exist | - | Checks if variable is exists (created). | [variable_exist] = killed_bosses
+variable_not_exist | - | Checks if variable not exists (not created). | [variable_not_exist] = killed_bosses
+variable_value | Value of the custom varaible. | Syntax: `value:variable_name` | [variable_value] > 10:killed_bosses <br> [variable_value] % 5:killed_mobs
 
 # ▶ Script Actions
 Actions defines what your script will do on certain arena event and if all script conditions are met.
@@ -165,4 +169,8 @@ change_spot | `spot` `state` | Changes state of a spot with specified id to a sp
 refill_supply_chest | `name` | Refills supply chest with specified id. | `[refill_supply_chest] name:"food"`
 adjust_mob_amount | `wave` `amount` | Increases/Decreases amount of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_amount] wave:"zombies" amount:"1"`
 adjust_mob_level | `wave` `amount` | Increases/Decreases levels of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_level] wave:"zombies" amount:"1"`
-inject_wave | `wave` `region` `spawners` | Injects wave with specified id to be spawned in specified arena region at specified region spawners. | `[inject_wave] wave:"zombies" region:"main"` or `[inject_wave] wave:"zombies" region:"main" spawners:"s1,s2,s3"`
+inject_wave | `wave` `region` `spawners` | Injects wave with specified id to be spawned in specified arena region at specified region spawners. | `[inject_wave] wave:"zombies" region:"main"` <br> `[inject_wave] wave:"zombies" region:"main" spawners:"s1,s2,s3"`
+create_variable | `name` `value` | Creates custom decimal variable with specified initial value and [placeholder](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Internal-Placeholders) to use in arena. | `[create_variable] name:"killed_bosses" value:"0.0"`
+set_variable | `name` `value` | Assigns specified value to **created** custom variable. | `[set_variable] name:"killed_bosses" value:"10"`
+inc_variable | `name` `value` | Increases **created** custom variable for specified amount. | `[inc_variable] name:"killed_bosses" value:"1.0"`
+dec_variable | `name` `value` | Decreases **created** custom variable for specified amount. | `[dec_variable] name:"killed_bosses" value:"1.0"`
