@@ -44,7 +44,7 @@ There are a few integrations with other plugins available to improve your experi
 Plugin | Description
 -- | --
 [Vault](https://www.spigotmc.org/resources/34315/) | Allows you to use your economy plugin as a currency provider for AMA.
-[GamePoints](https://www.spigotmc.org/resources/84121/) | Allows you to use it as a currency provider for AMA.
+[CoinsEngine](https://www.spigotmc.org/resources/84121/) | Allows you to use it as a currency provider for AMA. ⭐ **Recommended**
 [PlayerPoints](https://www.spigotmc.org/resources/80745/) | Allows you to use it as a currency provider for AMA.
 [Citizens](https://www.spigotmc.org/resources/13811/) | Allows you to display player skins when placing NPCs above [Stats Signs](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Setup-Arena-Signs).
 [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | Allows you to create dynamic holograms for Arenas, Kits, Regions and Stats, using the **/ama hologram** command.
