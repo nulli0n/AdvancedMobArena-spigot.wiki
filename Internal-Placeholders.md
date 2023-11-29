@@ -1,22 +1,28 @@
 There is a bunch of placeholders related to certain plugin objects, which you can use in configs and messages.
 
-This is **NOT** for PlaceholderAPI!
+<blockquote>
+⚠ <b>Warning:</b> These placeholders are available inside the plugin configs only! Click <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/PlaceholderAPI">here</a> for a list of <b>PlaceholderAPI</b> placeholders.
+</blockquote>
 
 **Arena Placeholders:**
 * `%arena_id%` - Arena unique identifier (file name).
 * `%arena_name%` - Arena display name.
-* `%arena_players%` - Amount of total players on the arena.
+* `%arena_permission%` - Arena permission node.
+* `%arena_real_players%` - Amount of all active players on the arena.
+* `%arena_ghost_players%` - Amount of spectators on the arena.
+* `%arena_dead_players%` - Amount of dead players on the arena.
+* `%arena_alive_players%` - Amount of alive players on the arena.
 * `%arena_players_max%` - Amount of maximum allowed players on the arena.
 * `%arena_mobs_alive%` - Amount of alive mobs on the arena.
 * `%arena_mobs_left%` - Amount of mobs that are not spawned yet.
 * `%arena_mobs_total%` - Total amount of mobs for the current arena wave.
 * `%arena_wave_number%` - Number of the current arena wave.
 * `%arena_wave_next_in%` - Amount of seconds before the next wave starts.
+* `%arena_end_countdown%` - Amount of seconds before arena will stop and reset.
 * `%arena_timeleft%` - Time until the game autimatically ends.
 * `%arena_score%` - Total game score (score of all players).
-* `%arena_permission%` - Arena permission node.
-* `%arena_requirement_permission%` - Displays if arena requires permission to join.
-* `%arena_requirement_payment%` - Displays payments required to join the arena.
+* `%arena_var_[name]%` - Displays formatted value of the custom variable.
+* `%arena_raw_var_[name]%` - Displays custom variable value without any formation.
 
 **Arena Player Placeholders:**
 * `%player_name%` - Player name.
@@ -25,6 +31,7 @@ This is **NOT** for PlaceholderAPI!
 * `%player_streak%` - Current player kill streak.
 * `%player_streak_decay%` - Seconds until kill streak resets.
 * `%player_kills%` - Amount of mobs killed.
+* `%player_kit_name%` - Player kit name.
 * `%player_score%` - Player score.
 
 **Arena Region Placeholders:**
