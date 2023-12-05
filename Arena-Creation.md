@@ -161,80 +161,106 @@ You may notice the <b>Provider</b> field. If you have <a href="https://github.co
 <img src="https://iili.io/JIqDfIt.png">
 <img src="https://iili.io/JIqDqhX.png">
 <br>
+<h2>All Waves</h2>
 <img src="https://iili.io/JIqDBQn.png">
 </div>
 <br>
 
 # ⚙ Creating Scripts
-Our first arena is almost done! The only thing left is to create a script to spawn our wave. If you still haven't checked out the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page, it's a good time to!
+Arena is almost ready to play! The only thing left is to create scripts to spawn waves. If you still haven't checked the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page, it's a good time to!
 
-We will spawn our `zombies` wave every time a new round starts. Let's start:
-1. Go to `Arena Editor`.
-2. Click on `Arena Script Manager`.
-3. Click on `Create Category`.
-4. You will be prompted to enter identifier. Let's call it `waves`, - where we make scripts for your waves.
+In this tutorial:
+* Arena will spawn `zombies` wave every round.
+* Arena will spawn `spiders` wave every 2 rounds.
+* Arena will spawn `boss` wave on 3rd round only.
+
+Let's do that:
+1. Click on `Arena Script Manager`.
+2. Click on `New Category`.
+4. Let's call it `waves`. Category name does not really matter, name it as you wish, but it's recommened to keep your scripts sorted.
 5. Category created. Open (click) it.
 
 <div align="center">
-<img src="https://iili.io/HXDK9m7.png" border="0">
-<img src="https://iili.io/HXDFyeS.png" border="0">
-<img src="https://iili.io/HXDKJI9.png" border="0">
+<img src="https://iili.io/JIqDx4f.png">
+<img src="https://iili.io/JIqDoEG.png">
 </div>
+
 <hr>
 
-Category names does not really matter. They exist to help you organize your scripts. Let's create a script for our wave:
-1. Click on `Create Script`.
-2. You will be prompted to enter identifier. Let's call it `spawn_zombies`.
-3. Script created. It has `WAVE_START` event by default. Exactly what we need in this case.
-4. Now, we need to add conditions and actions to it.
+This category will be used for spawn scripts only. But this is not mandatory.
+
+Let's create spawn scripts:
+1. Open (click) a category.
+2. Click on `New Script`.
+3. Enter script identifier. Repeat this for `spawn_zombies`, `spawn_spiders` and `spawn_boss` scripts.
+4. (Optional) Set script icons by drag & drop icon items on them.
+5. All scripts created with `WAVE_START` event by default. Mobs ususally spawned when round starts, so keep it unchanged.
 
 <div align="center">
-<img src="https://iili.io/HXDKdXe.png" border="0">
-<img src="https://iili.io/HXDK2Lu.png" border="0">
+<img src="https://iili.io/JIqDTYl.png">
+<img src="https://iili.io/JIqDI24.png">
 </div>
 <hr>
 
-Since we want to spawn our zombies **every** new round, we need a condition to check the current round number. In this case we will do it using the `% (EACH)` operator comparing to `1`:
-1. Right click our script for conditions editor.
-2. Click on `Create Conditions Section`. Learn about sections on the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page.
-3. You will be prompted to enter identifier. It does not really matter, so just type `default`.
-4. Section created. Left click it to add a new condition.
-5. You will be prompted to enter condition. Type `round_number % 1`.
-6. Condition is added.
+Scripts need conditions to execute it only when needed:
+1. Right click the `spawn_zombies` script to edit conditions.
+2. Click on `New Section`. Learn more about it on [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page.
+3. Section name does not really matter, so name it just `default`, but don't create multiple sections with the same name in one script.
+4. Click a section to add a new condition.
+5. Select `round_number` from a list in chat and add operator `%` with value `1`. So your chat input should look like: `round_number % 1`.
+
+Repeat these steps for `spawn_spiders` and `spawn_boss` scripts using the following conditions:
+* **spawn_spiders**: `round_number % 2`
+* **spawn_boss**: `round_number = 3`
 
 <div align="center">
-<img src="https://iili.io/HXDKFqb.png" border="0">
-<img src="https://iili.io/HXDKK1j.png" border="0">
-<img src="https://iili.io/HXDKfrx.png" border="0">
+<img src="https://iili.io/JIqDuv2.png">
+<img src="https://iili.io/JIqDApS.png">
+<br>
+<img src="https://iili.io/JIqD5T7.png">
+<img src="https://iili.io/JIqDYQe.png">
 </div>
+
 <hr>
 
-Now we need to add a script action that will spawn our wave:
+Script has conditions, but it does nothing, since it has no actions. Let's fix that:
 1. Return from conditions editor.
-2. Left click our script for actions editor.
-3. Click on `Create Action`.
-4. You will be prompted to enter action name. Select or type `inject_wave`.
-5. Action added. As you can see, it has two parameters: `wave` and `region`. Learn more about action parameters on the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page.
-6. Let's assign `wave` with our `zombies`, and `region` with our `main` region. Note: In this tutorial we created region named `main`, if you used other name, make sure to use replace it here.
-7. Approx script result you can see below.
+2. Left click the `spawn_zombies` script to open actions editor.
+3. Click on `New Action`.
+4. Select or type `inject_wave`.
+5. Action added. It has a few parameters needs to be filled: `region`, `spawners` and `wave`. Learn more about action parameters on the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page.
+6. Click an action to open parameters editor.
+7. Click on `region` and select region name from chat. In this tutorial arena has only `main` region created.
+8. Click on `spawners` and select `sides` spawner group name from chat.
+9. Click on `wave` and select `zombies` wave name from chat.
+
+Repeat these steps for `spawn_spiders` and `spawn_boss` scripts using the following parameters:
+* **spawn_spiders**: `region` = main, `spawners` = sides, `wave` = spiders.
+* **spawn_boss**: `region` = main, `spawners` = center, `wave` = boss.
 
 <div align="center">
-<img src="https://iili.io/HXDKBdQ.png" border="0">
-<img src="https://iili.io/HXDKNv2.png" border="0">
-<img src="https://iili.io/HXDKj24.png" border="0">
-<img src="https://iili.io/HXDKX4f.png" border="0">
-<img src="https://iili.io/HXDKwYl.png" border="0">
+<img src="https://iili.io/JIqDcCu.png">
+<img src="https://iili.io/JIqD04j.png">
+<img src="https://iili.io/JIqDNCg.png">
+<h2>Final Scripts</h2>
+<img src="https://iili.io/JIqDjZF.png">
+<br>
+<img src="https://iili.io/JIqDOGa.png">
+<br>
+<img src="https://iili.io/JIqDe6J.png">
 </div>
 
 # 🕹 Test Time
 Finally, our very-very basic arena is done and ready to play, don't forget to enable it first:
 <div align="center">
-<img src="https://iili.io/HXDFjb1.png" border="0">
+<img src="https://iili.io/JIqDv3v.png" border="0">
 </div>
 
-And let's see our zombies in game:
+And let's see our mob waves in game:
 <div align="center">
-<img src="https://iili.io/HXDFNzF.png" border="0">
+<img src="https://iili.io/JIqD8aR.png">
+<img src="https://iili.io/JIqDSvp.png">
+<img src="https://iili.io/JIqDUyN.png">
 </div>
 
 It's working! Now you have basic knowledge about arena creation. Hope you and your playrs will enjoy your creations!
