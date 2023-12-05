@@ -16,47 +16,71 @@ When creating and managing your arenas, you will use in-game editor all the time
 <b>Note:</b> In the most cases when creating things for arenas, you will be prompted to enter identifiers for them. You may find it annoying after some time, but it's very important to give you maximum control over your arena. These identifiers will be used when creating scripts for your arena, so choose them wisely.
 </blockquote>
 
-Okay, let's create out first arena! Open editor and follow the instructions:
-1. Click on `Arena Editor`.
-2. Click on `Create an Arena`.
+Time to create your first arena! Open editor (/ama editor) and follow the steps:
+1. Click on `Arenas`.
+2. Click on `New Arena`.
 3. You will be prompted to enter arena identifier. Let's use `tutorial`.
-4. We created blank arena configuration. It complains about some things we need to setup in next steps.
-5. Click it.
+4. Arena configuration created. Let's make it working.
+5. Open (click) the arena.
 
 <div align="center">
-<img src="https://iili.io/HXDFhOP.png">
-<img src="https://iili.io/HXDFX5B.png">
-<img src="https://iili.io/HXDFOWg.png">
+<img src="https://iili.io/JIqLj0Q.png">
+<img src="https://iili.io/JIqLhqx.png">
+<img src="https://iili.io/JIqLwgV.png">
 </div>
 
-# 🌍 Creating First Region
-We need to define an area for our arena where mobs and players will be spawned. In this example we have a very simple square arena. We will expand it in next tutorials. For now, follow the instructions:
-1. Click on `Region Manager`.
-2. Click on `Create Region`.
-3. You will be prompted to enter region identifier. Let's use `main`.
-4. Region created. It also complains about some things needs to be fixed.
-5. Click it.
+# 🧭 Setup Arena
+Each arena must have protection zone (so it can't be destroyed and no mobs will spawn there) with lobby and spectate locations for players.
+
+To do that:
+1. Click on `Setup Kit`.
+2. Use `Protection Zone Tool` to select two corners to cover the whole arena map.
+3. Use `Spectate` and `Lobby` tools to set spectate and lobby locations. Location is set from your position and direction.
+4. Use `Exit/Save Tool` to save changes.
+5. Approx result you can see below.
 
 <div align="center">
-<img src="https://iili.io/HXDFvqJ.png">
-<img src="https://iili.io/HXDFesa.png">
-<img src="https://iili.io/HXDF80v.png">
+<img src="https://iili.io/JIqtwg4.png">
+<br>
+<img src="https://iili.io/JIqte72.png">
+<img src="https://iili.io/JIqtOdl.png">
+<img src="https://iili.io/JIqtj1f.png">
+</div>
+
+# 🌍 Creating Arena Region
+Each arena must have at least one region (aka playable zone). This is where mobs and players are spawned and fighting.
+
+* You can create as many regions as you want. 
+* Regions are useful for map progression, different mob spawns, boss fights, etc.
+* Regions must be inside arena protection zone.
+
+Region creation steps:
+1. Click on `Region Manager`.
+2. Click on `New Region`.
+3. You will be prompted to enter region identifier. It will be used later in arena scripts, so name it wisely and remember it! Let's use `main`.
+4. Region created. Let's make it working.
+5. Open (click) the region.
+
+<div align="center">
+<img src="https://iili.io/JIqtkeS.png">
+<img src="https://iili.io/JIqtvm7.png">
+<img src="https://iili.io/JIqtSI9.png">
 </div>
 
 <hr>
 
-Now, we need to define region area and create spawn points:
-1. Click on `Region Setup Kit`.
-2. You will get a set of tools. Read their descriptions to get a usage idea.
-3. Approx result you can see below.
-4. When you're done, use the `Save Tool` to return in Editor.
+First of all, select region zone:
+1. Click on `Setup Kit`.
+2. Use `Cuboid Selector` tool to select two region corners.
+3. Use `Player Spawn Tool` to set spawn location for players. Location is set from your position and direction.
+4. Use `Save Tool` to save changes and return to editor.
+5. Approx result you can see below.
 
 <div align="center">
-<img src="https://iili.io/HXDFSgR.png">
+<img src="https://iili.io/JIqtUXe.png">
 <br>
-<img src="https://iili.io/HXDFr5N.png">
-<img src="https://iili.io/HXDFgJp.png">
-<img src="https://iili.io/HXDF6bt.png">
+<img src="https://iili.io/JIqtPrx.png">
+<img src="https://iili.io/JIqt61j.png">
 </div>
 
 <hr>
@@ -71,19 +95,6 @@ Now, set our region as default one and enable it (make sure it does not complain
 <blockquote>
 <b>Note:</b> Default region is the first place, where players will spawn on game start. Make sure your region bounds are valid and covers all your arena/room including floor.
 </blockquote>
-
-# 🧭 Setup Arena Locations
-Also we need to define a few global locations for our arena:
-1. Return to `Arena Editor`.
-2. Click on `Arena Setup Kit`.
-3. You will get a set of tools. Like with **Region Setup Kit**, read their descriptions and use to set arena locations.
-4. Approx result you can see below.
-
-<div align="center">
-<img src="https://iili.io/HXDFsXn.png">
-<br>
-<img src="https://iili.io/HXDFt1f.png">
-</div>
 
 # 🌊 Creating Waves
 Arena zone and locations are set. But no mobs will be spawned there. Let's fix that by creating a simple wave with zombies:
