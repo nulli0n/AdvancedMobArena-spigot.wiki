@@ -21,25 +21,26 @@ Time to create your first arena! Open editor (/ama editor) and follow the steps:
 2. Click on `New Arena`.
 3. You will be prompted to enter arena identifier. Let's use `tutorial`.
 4. Arena configuration created. Let's make it working.
-5. Open (click) the arena.
 
 <div align="center">
 <img src="https://iili.io/JIqLj0Q.png">
 <img src="https://iili.io/JIqLhqx.png">
-<img src="https://iili.io/JIqLwgV.png">
+
 </div>
 
 # 🧭 Setup Arena
 Each arena must have protection zone (so it can't be destroyed and no mobs will spawn there) with lobby and spectate locations for players.
 
 To do that:
-1. Click on `Setup Kit`.
-2. Use `Protection Zone Tool` to select two corners to cover the whole arena map.
-3. Use `Spectate` and `Lobby` tools to set spectate and lobby locations. Location is set from your position and direction.
-4. Use `Exit/Save Tool` to save changes.
-5. Approx result you can see below.
+1. Open (click) the arena.
+2. Click on `Setup Kit`.
+3. Use `Protection Zone Tool` to select two corners to cover the whole arena map.
+4. Use `Spectate` and `Lobby` tools to set spectate and lobby locations. Location is set from your position and direction.
+5. Use `Exit/Save Tool` to save changes.
+6. Approx result you can see below.
 
 <div align="center">
+<img src="https://iili.io/JIqLwgV.png">
 <img src="https://iili.io/JIqtwg4.png">
 <br>
 <img src="https://iili.io/JIqte72.png">
@@ -59,24 +60,24 @@ Region creation steps:
 2. Click on `New Region`.
 3. You will be prompted to enter region identifier. It will be used later in arena scripts, so name it wisely and remember it! Let's use `main`.
 4. Region created. Let's make it working.
-5. Open (click) the region.
 
 <div align="center">
 <img src="https://iili.io/JIqtkeS.png">
 <img src="https://iili.io/JIqtvm7.png">
-<img src="https://iili.io/JIqtSI9.png">
 </div>
 
 <hr>
 
-First of all, select region zone:
-1. Click on `Setup Kit`.
-2. Use `Cuboid Selector` tool to select two region corners.
-3. Use `Player Spawn Tool` to set spawn location for players. Location is set from your position and direction.
-4. Use `Save Tool` to save changes and return to editor.
-5. Approx result you can see below.
+First, select region zone:
+1. Open (click) the region.
+2. Click on `Setup Kit`.
+3. Use `Cuboid Selector` tool to select two region corners.
+4. Use `Player Spawn Tool` to set spawn location for players. Location is set from your position and direction.
+5. Use `Save Tool` to save changes and return to editor.
+6. Approx result you can see below.
 
 <div align="center">
+<img src="https://iili.io/JIqtSI9.png">
 <img src="https://iili.io/JIqtUXe.png">
 <br>
 <img src="https://iili.io/JIqtPrx.png">
@@ -85,49 +86,84 @@ First of all, select region zone:
 
 <hr>
 
-Now, set our region as default one and enable it (make sure it does not complain about any problems):
+Regions need mob spawn locations to spawn mobs here.
+
+* Spawners are splitted by groups, this allows you to use different sets of spawn locations depends on your needs.
+* Each group can have as many spawners as you want.
+
+Let's create 2 spawner groups: `sides` and `center`. First one is for regular mobs, the last one is for bosses:
+1. Click on `Mob Spawners`.
+2. Click on `New Group`.
+2.1 Enter `sides`.
+2.2 Repeat step #2 and enter `center`.
+3. Click on `sides` and select spawn locations using `Spawner Tool`.
+3.1 Repeat step #3 for `center` group.
+4. Approx result you can see below.
 
 <div align="center">
-<img src="https://iili.io/HXDF4eI.png">
-<img src="https://iili.io/HXDFizX.png">
-</div>
-
-<blockquote>
-<b>Note:</b> Default region is the first place, where players will spawn on game start. Make sure your region bounds are valid and covers all your arena/room including floor.
-</blockquote>
-
-# 🌊 Creating Waves
-Arena zone and locations are set. But no mobs will be spawned there. Let's fix that by creating a simple wave with zombies:
-1. Go to `Arena Editor`.
-2. Click on `Arena Wave Manager`.
-3. Click on `Create Wave`.
-4. You will be prompted to enter wave identifier. Let's call it `zombies`.
-5. Wave created. Now open (click) it.
-
-<div align="center">
-<img src="https://iili.io/HXDFZqG.png">
-<img src="https://iili.io/HXDFLss.png">
-
-<img src="https://iili.io/HXDFDg4.png">
-<img src="https://iili.io/HXDFmdl.png">
+<img src="https://iili.io/JIqtgLu.png">
+<img src="https://iili.io/JIqt4qb.png">
+<img src="https://iili.io/JIqtsdQ.png">
+<br>
+<img src="https://iili.io/JIqtZmP.png">
 </div>
 
 <hr>
 
-Each wave is simply a set of mobs to be spawned together. Our wave don't have any yet, let's add a few ones:
-1. Click on `Add Mob`.
-2. A new entry will appear. We have to assign some mob with it since it's `null`.
-3. Left click it and select `zombie` from a list of suggested values.
-4. Create another mob for `zombie_baby`.
-5. Also, we set amount of `zombie` mob to `4`, amount of `zombie_baby` to `2` and a chance for `zombie_baby` of `25%`.
-6. Approx result you can see below.
+Finally, make sure region is set as default one and make it active:
+<div align="center">
+<img src="https://iili.io/JIqtL7V.png">
+<img src="https://iili.io/JIqtDI1.png">
+</div>
+
+# 🌊 Creating Waves
+Arena playground is configured and ready. Now arena needs "waves" - preconfigured mob groups.
+
+Let's create a few waves: `zombies` - with zombies, `spiders` - with spiders, and `boss` - with just one wither skeleton:
+1. Click on `Wave Manager`.
+2. Click on `Waves`.
+3. Click on `New Wave`.
+4. Enter wave identifier. Repeat this for `zombies`, `spiders` and `boss` waves.
+6. (Optionally) Set wave icons by drag & drop icon item on them.
 
 <div align="center">
-<img src="https://iili.io/HXDFp72.png">
+<img src="https://iili.io/JIqtbhF.png">
+<img src="https://iili.io/JIqtmLg.png">
+<br>
+<img src="https://iili.io/JIqtyBa.png">
+<img src="https://iili.io/JIqD9EJ.png">
+</div>
+
+<hr>
+
+Created waves are empty - they have no mobs in them. Let's fix that:
+1. Click a wave.
+2. Click on `Add Mob`.
+3. A new entry will appear. It says `null` since it don't yet know which mob we want to use.
+
+<blockquote>
+You may notice the <b>Provider</b> field. If you have <a href="https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Compatibility">Compatible</a> custom mob plugins installed, you will be able use them as providers to spawn custom mobs. By default internal <b>AMA</b> provider is used with mobs created in <b>/mobs/</b> sub-folder.
+</blockquote>
+
+4. Select mob provider (if needed), set mob name, start amount, level and spawn chance.
+5. Approx result used in this tutorial you can see below.
+
+<div align="center">
+<img src="https://iili.io/JIqDHrv.png">
+<img src="https://iili.io/JIqDd2R.png">
+<img src="https://iili.io/JIqD27p.png">
+<br>
+<h2>Zombies Wave</h2>
+<img src="https://iili.io/JIqD3kN.png">
+<img src="https://iili.io/JIqDFpI.png">
+<br>
+<h2>Spiders Wave</h2>
+<img src="https://iili.io/JIqDfIt.png">
+<img src="https://iili.io/JIqDqhX.png">
+<br>
+<img src="https://iili.io/JIqDBQn.png">
 </div>
 <br>
-
-You may notice the `Provider` field. If you have [Compatible](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Compatibility) custom mob plugins installed, you will be able use them as providers to spawn custom mobs. By default internal `AMA` provider is used with mobs created in `/mobs/` sub-folder.
 
 # ⚙ Creating Scripts
 Our first arena is almost done! The only thing left is to create a script to spawn our wave. If you still haven't checked out the [Scripts](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Arena-Scripts) page, it's a good time to!
