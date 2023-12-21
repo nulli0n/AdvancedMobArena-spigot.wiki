@@ -108,7 +108,7 @@ players_amount | Amount of players in arena. | | [players_amount] = 1
 enemy_mobs_amount | Amount of alive enemy mobs. | | [enemy_mobs_amount] = 0
 ally_mobs_amount | Amount of alive allied mobs. | | [ally_mobs_amount] > 0
 game_score | Total arena score | Arena score computed by sum up score of each player. | [game_score] > 500
-mob_id | Mob identifier. <br> Format is: `proider:mob_name` <br> Provider names you can see in AMA startup logs. | Use it only for `MOB_KILLED` event! | [mob_id] = ama:zombie <br> [mob_id] = mythicmobs:skeletonking
+mob_id | Mob identifier (from your mobs plugin, or /mobs/ folder if AMA mob). | Use it only for `MOB_KILLED` event! | [mob_id] = zombie <br> [mob_id] = skeletonking
 region_is_empty | - | Checks if there are no players in specified region. | [region_is_empty] = main
 region_not_empty | - | Checks if there are any players in specified region. | [region_not_empty] = main
 region_locked | - | Checks if region from specified value is locked. | [region_locked] = main
