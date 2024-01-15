@@ -134,6 +134,8 @@ Actions defines what your script will do on certain arena event and if all scrip
 
 You can have as many actions as you want. They are performed in the order as you place them.
 
+Every script action can have the `delay` parameter. It makes certain action to execute **X** ticks **later**. 20 ticks = 1 second.
+
 Syntax for all actions is as follows:
 ```yaml
 [action] [argumnet]:"[value]"
@@ -154,23 +156,23 @@ Some actions requires `target` argument, that accepts Target Type. Here is a lis
 **List of Actions:**
 Action | Arguments | Comment | Example
 -- | -- | -- | --
-unlock_region | `region` | Unlocks region with specified id. | `[unlock_region] region:"main"`
-lock_region | `region` | Locks region with specified id. | `[lock_region] region:"main"`
-unlock_shop | - | Unlocks arena shop. | `[unlock_shop]`
-lock_shop | - | Locks arena shop. | `[lock_shop]`
-unlock_shop_category | `shop_category` | Unlocks arena shop category with specified id. | `[unlock_shop_category] shop_category:"potions"`
-lock_shop_category | `shop_category` | Locks arena shop category with specified id. | `[lock_shop_category] shop_category:"potions"`
-unlock_shop_product | `shop_category` `shop_product` | Unlocks arena shop product with specified id in specified category. | `[unlock_shop_product] shop_category:"potions" shop_product:"heal_potion"`
-lock_shop_product | `shop_category` `shop_product` | Locks arena shop product with specified id in specified category. | `[lock_shop_product] shop_category:"potions" shop_product:"heal_potion"`
-give_reward | `reward` `target` | Gives reward with specified id to specified target(s). | `[give_reward] reward:"apple" target:"PLAYER_ALL"`
-run_command | `name` `target` | Executes specified command on specified target(s). | `[run_command] name:"say Hello!" target:"GLOBAL"`
-broadcast | `message` `target` | Sends specified message to specified target(s). | `[broadcast] message:"&eHello!" target:"PLAYER_ALL"`
-change_spot | `spot` `state` | Changes state of a spot with specified id to a specified state. | `[change_spot] spot:"gate" state:"open"`
-refill_supply_chest | `name` | Refills supply chest with specified id. | `[refill_supply_chest] name:"food"`
-adjust_mob_amount | `wave` `amount` | Increases/Decreases amount of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_amount] wave:"zombies" amount:"1"`
-adjust_mob_level | `wave` `amount` | Increases/Decreases levels of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_level] wave:"zombies" amount:"1"`
-inject_wave | `wave` `region` `spawners` | Injects wave with specified id to be spawned in specified arena region at specified region spawners. | `[inject_wave] wave:"zombies" region:"main"` <br> `[inject_wave] wave:"zombies" region:"main" spawners:"s1,s2,s3"`
-create_variable | `name` `value` | Creates custom decimal variable with specified initial value and [placeholder](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Internal-Placeholders) to use in arena. | `[create_variable] name:"killed_bosses" value:"0.0"`
-set_variable | `name` `value` | Assigns specified value to **created** custom variable. | `[set_variable] name:"killed_bosses" value:"10"`
-inc_variable | `name` `value` | Increases **created** custom variable for specified amount. | `[inc_variable] name:"killed_bosses" value:"1.0"`
-dec_variable | `name` `value` | Decreases **created** custom variable for specified amount. | `[dec_variable] name:"killed_bosses" value:"1.0"`
+unlock_region | `region` `delay` | Unlocks region with specified id. | `[unlock_region] region:"main"`
+lock_region | `region` `delay` | Locks region with specified id. | `[lock_region] region:"main"`
+unlock_shop | `delay` | Unlocks arena shop. | `[unlock_shop]`
+lock_shop | `delay` | Locks arena shop. | `[lock_shop]`
+unlock_shop_category | `shop_category` `delay` | Unlocks arena shop category with specified id. | `[unlock_shop_category] shop_category:"potions"`
+lock_shop_category | `shop_category` `delay` | Locks arena shop category with specified id. | `[lock_shop_category] shop_category:"potions"`
+unlock_shop_product | `shop_category` `shop_product` `delay` | Unlocks arena shop product with specified id in specified category. | `[unlock_shop_product] shop_category:"potions" shop_product:"heal_potion"`
+lock_shop_product | `shop_category` `shop_product` `delay` | Locks arena shop product with specified id in specified category. | `[lock_shop_product] shop_category:"potions" shop_product:"heal_potion"`
+give_reward | `reward` `target` `delay` | Gives reward with specified id to specified target(s). | `[give_reward] reward:"apple" target:"PLAYER_ALL"`
+run_command | `name` `target` `delay` | Executes specified command on specified target(s). | `[run_command] name:"say Hello!" target:"GLOBAL"`
+broadcast | `message` `target` `delay` | Sends specified message to specified target(s). | `[broadcast] message:"&eHello!" target:"PLAYER_ALL"`
+change_spot | `spot` `state` `delay` | Changes state of a spot with specified id to a specified state. | `[change_spot] spot:"gate" state:"open"`
+refill_supply_chest | `name` `delay` | Refills supply chest with specified id. | `[refill_supply_chest] name:"food"`
+adjust_mob_amount | `wave` `amount` `delay` | Increases/Decreases amount of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_amount] wave:"zombies" amount:"1"`
+adjust_mob_level | `wave` `amount` `delay` | Increases/Decreases levels of mobs in a wave with specified id. Negative values are allowed. | `[adjust_mob_level] wave:"zombies" amount:"1"`
+inject_wave | `wave` `region` `spawners` `delay` | Injects wave with specified id to be spawned in specified arena region at specified region spawners. | `[inject_wave] wave:"zombies" region:"main"` <br> `[inject_wave] wave:"zombies" region:"main" spawners:"s1,s2,s3"`
+create_variable | `name` `value` `delay` | Creates custom decimal variable with specified initial value and [placeholder](https://github.com/nulli0n/AdvancedMobArena-spigot/wiki/Internal-Placeholders) to use in arena. | `[create_variable] name:"killed_bosses" value:"0.0"`
+set_variable | `name` `value` `delay` | Assigns specified value to **created** custom variable. | `[set_variable] name:"killed_bosses" value:"10"`
+inc_variable | `name` `value` `delay` | Increases **created** custom variable for specified amount. | `[inc_variable] name:"killed_bosses" value:"1.0"`
+dec_variable | `name` `value` `delay` | Decreases **created** custom variable for specified amount. | `[dec_variable] name:"killed_bosses" value:"1.0"`
