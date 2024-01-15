@@ -18,6 +18,9 @@ The main plugin command name can be changed in the `config.yml`. By default it's
 * `/ama forceend <arena>` - Force stop the arena.
 * `/ama forcestart <arena>` - Force start the arena.
 * `/ama join [arena]` - Join the arena.
+* `/ama kit [help]` - Kit commands.
+    * `/ama kit add <player> <kit>` - Add kit to a player account.
+    * `/ama kit remove <player> <kit>` - Remove kit off a player account.
 * `/ama leave` - Leave the arena.
 * `/ama list` - Open Arena list GUI.
 * `/ama region <lock/unlock> <region>` - Lock or unlock the arena region.
