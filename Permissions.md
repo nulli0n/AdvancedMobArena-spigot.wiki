@@ -3,10 +3,7 @@
     * `advancedmobarena.command` - Grants access to all the plugin subcommands.
         * `advancedmobarena.command.balance` - Grants access to **/ama coins balance** command.
         * `advancedmobarena.command.balance.others` - Grants access to **/ama coins balance** command on other players.
-        * `advancedmobarena.command.coins` - Grants access to **/ama currency** command (without sub-commands).
-        * `advancedmobarena.command.coins.add` - Grants access to **/ama coins add** command.
-        * `advancedmobarena.command.coins.remove` - Grants access to **/ama coins remove** command.
-        * `advancedmobarena.command.coins.set` - Grants access to **/ama coins set** command.
+        * `advancedmobarena.command.coins` - Grants access to **/ama coins** command (with all sub-commands).
         * `advancedmobarena.command.editor` - Grants access to **/ama editor** command.
         * `advancedmobarena.command.forceend` - Grants access to **/ama forceend** command.
         * `advancedmobarena.command.forcestart` - Grants access to **/ama forcestart** command.
@@ -14,6 +11,7 @@
         * `advancedmobarena.command.hologram` - Grants access to **/ama hologram** command (without sub-commands).
         * `advancedmobarena.command.hologram.add` - Grants access to **/ama hologram add** command.
         * `advancedmobarena.command.hologram.remove` - Grants access to **/ama hologram remove** command.
+        * `advancedmobarena.command.kit` - Grants access to **/ama kit** command (with all sub-commands).
         * `advancedmobarena.command.leave` - Grants access to **/ama leave** command.
         * `advancedmobarena.command.list` - Grants access to **/ama list** command.
         * `advancedmobarena.command.reload` - Grants access to **/ama reload** command.
