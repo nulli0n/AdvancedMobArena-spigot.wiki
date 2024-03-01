@@ -64,10 +64,10 @@ Here is a list of all arena events you can use in your scripts:
   * `SHOP_CATEGORY_UNLOCKED` - Called when some shop category unlocked.
   * `SHOP_ITEM_LOCKED` - Called when some shop product locked.
   * `SHOP_ITEM_UNLOCKED` - Called when some shop product unlocked.
-  * `PLAYER_JOIN` - Called when a player joined the arena.
-  * `PLAYER_LEAVE` - Called when a player left the arena.
-  * `PLAYER_DEATH` - Called when a player died on arena.
-  * `MOB_KILLED` - Called when a mob is killed/died.
+  * `PLAYER_JOIN` - Called when a player joined the arena. Supports **EVENT_PLAYER** target type.
+  * `PLAYER_LEAVE` - Called when a player left the arena. Supports **EVENT_PLAYER** target type.
+  * `PLAYER_DEATH` - Called when a player died on arena. Supports **EVENT_PLAYER** target type.
+  * `MOB_KILLED` - Called when a mob is killed/died. Supports **EVENT_PLAYER** target type.
   * `REGION_LOCKED` - Called when some region locked.
   * `REGION_UNLOCKED` - Called when some region unlocked.
   * `SPOT_CHANGED` - Called when some spot changes its state.
@@ -150,6 +150,7 @@ Syntax for all actions is as follows:
 Some actions requires `target` argument, that accepts Target Type. Here is a list of them:
   * `PLAYER_ALL` - All players on arena.
   * `PLAYER_RANDOM` - Random player on arena.
+  * `EVENT_PLAYER` - Player involved in certain event (not all actions & events supports this).
   * `GLOBAL` - Not bound to anyone. Used in `run_command` action to execute command by a server.
 
 
